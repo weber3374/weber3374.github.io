@@ -1,0 +1,61 @@
+/* GoodHEP 與 GoodOps 網頁共用樣式；品牌色由 body 的 class 決定 */
+:root{color-scheme:light dark;--bg:#fff;--ink:#16212b;--soft:#566370;--line:#e1e7ec}
+.ops{--a:#2b77b8;--b:#1c4f91;--link:#1c5da8;--tint:#e9f3fb}
+.hep{--a:#0f806b;--b:#105650;--link:#0d6e5d;--tint:#e5f4f0}
+@media (prefers-color-scheme:dark){
+:root{--bg:#0f1417;--ink:#eef2f5;--soft:#a5b1bb;--line:#29333a}
+.ops{--a:#2b6fab;--b:#163c6e;--link:#8cc6f2;--tint:#172b3d}
+.hep{--a:#0f7664;--b:#0d423d;--link:#74cfb9;--tint:#14302b}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+/* 一次只顯示一種語言：#en 顯示英文，其他情況顯示中文 */
+#en{display:none}
+body:has(#en:target) #en{display:block}
+body:has(#en:target) #zh{display:none}
+.wrap{max-width:1000px;margin:auto;padding-inline:max(22px,env(safe-area-inset-left))}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}
+.hero .wrap{position:relative;padding-block:18px clamp(44px,7vw,76px)}
+.mark{position:absolute;width:min(78vw,620px);right:-110px;top:50%;transform:translateY(-46%);opacity:.17;pointer-events:none}
+.hero a{color:#fff}
+.hero a:focus-visible{outline-color:#fff}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;margin-bottom:clamp(36px,6vw,64px)}
+nav div{display:flex;gap:20px}
+nav a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.icon{display:block;width:92px;height:92px;border-radius:21px;box-shadow:0 10px 28px #0006,0 0 0 1px #ffffff40}
+h1{margin:22px 0 8px;font-size:clamp(32px,6vw,48px);line-height:1.15;font-weight:700;text-wrap:balance}
+.hero p{max-width:36em;margin:10px 0 0;font-size:18px;line-height:1.65}
+.hero .meta{margin-top:0;font-size:16px}
+.hero .button{display:inline-flex;align-items:center;gap:10px;max-width:100%;min-height:50px;margin-top:24px;padding:10px 20px;border-radius:14px;background:#fff;color:#16406f;font-weight:600;line-height:1.35;text-decoration:none}
+.hep .hero .button{color:#0d5a4e}
+.button svg{flex:none}
+.hero .note{font-size:15px;margin-top:18px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{padding-block:clamp(16px,3vw,32px) 48px}
+.part{display:grid;gap:4px 48px;padding-block:32px;border-bottom:1px solid var(--line)}
+.part:last-child{border:0}
+h2 b{font-weight:inherit}
+h2{display:flex;align-items:center;gap:14px;margin:0;font-size:21px;line-height:1.4}
+h2 span{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:var(--tint);color:var(--link)}
+h3{margin:26px 0 2px;font-size:18px;line-height:1.5}
+.text>:first-child{margin-top:12px}
+.text p{margin:0 0 12px}
+.text>:last-child{margin-bottom:0}
+ul{margin:0;padding-left:1.2em}
+li{margin-bottom:10px}
+li::marker{color:var(--link)}
+footer{background:var(--tint)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;padding-block:28px}
+footer a{display:inline-flex;align-items:center;gap:12px;min-height:48px;color:var(--ink);font-weight:600;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer img{width:44px;height:44px;border-radius:10px}
+@media (min-width:800px){
+.part{grid-template-columns:300px minmax(0,1fr);padding-block:40px}
+h2{align-items:flex-start}h2 b{padding-top:8px}
+.text>:first-child{margin-top:8px}
+.mark{right:-20px}}
+@media print{#zh,#en{display:block!important}.mark,nav,footer{display:none}.hero{color:#000;background:none}.hero .button{padding:0}}

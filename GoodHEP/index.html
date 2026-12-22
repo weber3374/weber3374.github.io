@@ -2,25 +2,33 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GoodHEP 支援 Support</title>
-<style>
-body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Helvetica Neue",sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.7;color:#1d1d1f;background:#fff}
-h1{font-size:1.7em;margin-bottom:.2em}h2{font-size:1.25em;margin-top:2em}
-nav a{margin-right:1em}hr{margin:3em 0;border:none;border-top:1px solid #d2d2d7}.contact{font-size:1.1em}
-@media (prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}a{color:#4da3ff}hr{border-top-color:#424245}}
-</style>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="../shared/good.css">
+<script>
+// 沒有指定語言時，非中文裝置直接看英文；JavaScript 關閉時顯示中文
+if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
+</script>
 </head>
-<body>
-<nav><a href="#zh">繁體中文</a><a href="#en">English</a><a href="privacy.html">隱私權政策 Privacy</a></nav>
-
+<body class="hep">
 <section id="zh" lang="zh-Hant">
+<header class="hero">
+<img class="mark" src="mark.svg" alt="">
+<div class="wrap">
+<nav><div><a href="index.html#zh" aria-current="page">支援</a><a href="privacy.html#zh">隱私權政策</a></div><a href="#en" lang="en">English</a></nav>
+<img class="icon" src="icon.png" alt="GoodHEP" width="92" height="92">
 <h1>GoodHEP 支援</h1>
 <p>GoodHEP 是給治療師與個案使用的居家運動 App：治療師開好居家運動並個別邀請個案，個案在家看示範影片跟著做、記錄完成情形。</p>
-<p class="contact">聯絡我們：<a href="mailto:bearhung1992@outlook.com">bearhung1992@outlook.com</a></p>
-<p>來信請說明使用的是治療師端或個案端、iPhone 型號與 iOS 版本。如果 App 顯示錯誤代碼，請一併附上。請不要在信中提供個案的真實姓名或任何可辨識身分的資料。</p>
-
-<h2>常見問題</h2>
+<a class="button" href="mailto:bearhung1992@outlook.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7.500L12 13l8.500-5.500"/></svg><span>聯絡我們：bearhung1992@outlook.com</span></a>
+<p class="note">來信請說明使用的是治療師端或個案端、iPhone 型號與 iOS 版本。如果 App 顯示錯誤代碼，請一併附上。請不要在信中提供個案的真實姓名或任何可辨識身分的資料。</p>
+</div>
+</header>
+<main class="wrap">
+<div class="part">
+<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>常見問題</b></h2>
+<div class="text">
 <h3>需要註冊帳號嗎？</h3>
 <p>不需要。GoodHEP 使用你 iPhone 上登入的 iCloud 同步資料，請確認「設定 → 你的名字 → iCloud」已登入。</p>
 <h3>個案點了邀請連結卻打不開？</h3>
@@ -31,20 +39,33 @@ nav a{margin-right:1em}hr{margin:3em 0;border:none;border-top:1px solid #d2d2d7}
 <p>治療師可直接建檔，並匯出 A4 PDF 衛教單給個案。</p>
 <h3>怎麼刪除資料？</h3>
 <p>請見<a href="privacy.html#zh">隱私權政策</a>的「保存與刪除」。</p>
-
-<h2>使用說明</h2>
+</div>
+</div>
+<div class="part">
+<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.700h.01"/></svg></span><b>使用說明</b></h2>
+<div class="text">
 <p>GoodHEP 提供治療師開立之衛教提醒與自我運動紀錄輔助，不是醫療器材，不提供診斷，也不取代專業醫療判斷。運動中如有刺痛或明顯不適，請立即停止並告知你的治療師；做任何醫療決定前，請先諮詢醫師。</p>
+</div>
+</div>
+</main>
+<footer><div class="wrap"><a href="../GoodOps/index.html#zh"><img src="../GoodOps/icon.png" alt="" width="44" height="44">GoodOps 支援</a><a href="../GoodHEP/index.html#zh"><img src="../GoodHEP/icon.png" alt="" width="44" height="44">GoodHEP 支援</a></div></footer>
 </section>
-
-<hr>
-
 <section id="en" lang="en">
+<header class="hero">
+<img class="mark" src="mark.svg" alt="">
+<div class="wrap">
+<nav><div><a href="index.html#en" aria-current="page">Support</a><a href="privacy.html#en">Privacy Policy</a></div><a href="#zh" lang="zh-Hant">繁體中文</a></nav>
+<img class="icon" src="icon.png" alt="GoodHEP" width="92" height="92">
 <h1>GoodHEP Support</h1>
 <p>GoodHEP is a home exercise app for therapists and their patients. Therapists build home exercise plans and invite each patient individually; patients follow demo videos at home and log what they did.</p>
-<p class="contact">Contact us: <a href="mailto:bearhung1992@outlook.com">bearhung1992@outlook.com</a></p>
-<p>Please tell us whether you use the therapist or patient side, your iPhone model, and iOS version, plus any error code shown in the app. Please do not include patients' real names or any identifying information.</p>
-
-<h2>FAQ</h2>
+<a class="button" href="mailto:bearhung1992@outlook.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M3.500 7.500L12 13l8.500-5.500"/></svg><span>Contact us: bearhung1992@outlook.com</span></a>
+<p class="note">Please tell us whether you use the therapist or patient side, your iPhone model, and iOS version, plus any error code shown in the app. Please do not include patients' real names or any identifying information.</p>
+</div>
+</header>
+<main class="wrap">
+<div class="part">
+<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>FAQ</b></h2>
+<div class="text">
 <h3>Do I need to sign up?</h3>
 <p>No. GoodHEP syncs with the iCloud account on your iPhone. Make sure you are signed in under Settings → your name → iCloud.</p>
 <h3>A patient's invite link doesn't open.</h3>
@@ -55,9 +76,16 @@ nav a{margin-right:1em}hr{margin:3em 0;border:none;border-top:1px solid #d2d2d7}
 <p>Therapists can create a record for them and export an A4 PDF handout.</p>
 <h3>How do I delete data?</h3>
 <p>See "Retention and deletion" in the <a href="privacy.html#en">Privacy Policy</a>.</p>
-
-<h2>Please note</h2>
+</div>
+</div>
+<div class="part">
+<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.700h.01"/></svg></span><b>Please note</b></h2>
+<div class="text">
 <p>GoodHEP provides educational reminders given by your therapist and self-tracking aids for home exercise. It is not a medical device, does not provide diagnosis, and does not replace professional medical judgment. If you feel sharp pain or marked discomfort, stop immediately and tell your therapist. Consult a doctor before making any medical decisions.</p>
+</div>
+</div>
+</main>
+<footer><div class="wrap"><a href="../GoodOps/index.html#en"><img src="../GoodOps/icon.png" alt="" width="44" height="44">GoodOps Support</a><a href="../GoodHEP/index.html#en"><img src="../GoodHEP/icon.png" alt="" width="44" height="44">GoodHEP Support</a></div></footer>
 </section>
 </body>
 </html>
