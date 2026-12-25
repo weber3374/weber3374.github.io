@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G67H22DZR2.com.goodhep.ops"],
+        "components": [
+          { "/": "/GoodOps/s", "comment": "GoodOps QR code stickers" },
+          { "/": "/GoodOps/s/*", "comment": "GoodOps QR code stickers" }
+        ]
+      }
+    ]
+  }
+}

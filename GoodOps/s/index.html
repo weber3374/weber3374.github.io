@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>GoodOps QR code</title>
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../../shared/good.css">
+<!-- 貼紙的網址是 /GoodOps/s/#<器材編號>.<耗材編號>，已經印出去的貼紙靠這一頁和 /.well-known/apple-app-site-association，不可移除或改路徑。 -->
+<style>
+/* # 後面是貼紙編號，不能用來切換語言，所以由最下面的程式決定顯示哪一段 */
+[hidden]{display:none!important}
+</style>
+</head>
+<body class="ops">
+<section id="page-zh" lang="zh-Hant">
+<header class="hero">
+<div class="wrap">
+<img class="icon" src="../icon.png" alt="GoodOps" width="92" height="92">
+<h1>這是 GoodOps 的耗材貼紙</h1>
+<p>裝了 GoodOps 的 iPhone 掃這張貼紙，就會記錄更換耗材、扣一份庫存並重新倒數。</p>
+<a class="button open" hidden href="#"><span>打開 GoodOps</span></a>
+<p class="note">按了沒有反應，表示這支手機還沒安裝 GoodOps。貼紙裡只有編號，這個網頁不會收到或保存任何資料。</p>
+</div>
+</header>
+</section>
+<section id="page-en" lang="en" hidden>
+<header class="hero">
+<div class="wrap">
+<img class="icon" src="../icon.png" alt="GoodOps" width="92" height="92">
+<h1>This Is a GoodOps Supply Sticker</h1>
+<p>On an iPhone with GoodOps installed, scanning this sticker records a supply change, deducts one from stock, and restarts the countdown.</p>
+<a class="button open" hidden href="#"><span>Open GoodOps</span></a>
+<p class="note">If nothing happens, GoodOps isn’t installed on this phone. The sticker holds only an ID, and this page doesn’t receive or store any data.</p>
+</div>
+</header>
+</section>
+<script>
+if(!/^zh/i.test(navigator.language||'')){document.documentElement.lang='en';document.getElementById('page-zh').hidden=true;document.getElementById('page-en').hidden=false}
+var code=location.hash.slice(1);
+// 只接受貼紙的格式，其他內容不顯示按鈕
+if(/^[\w~%-]+\.[\w~%-]+$/.test(code))document.querySelectorAll('a.open').forEach(function(a){a.href='goodops://scan/'+code;a.hidden=false})
+</script>
+</body>
+</html>
