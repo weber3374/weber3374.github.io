@@ -26,21 +26,216 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </div>
 </header>
 <main class="wrap">
+<div class="faq" data-count="找到 {n} 題">
+<div class="find" role="search" hidden>
+<label for="q-zh">搜尋常見問題</label>
+<div class="field"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg><input id="q-zh" type="search" placeholder="搜尋，例如：換手機、沒收到通知" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>清除</button></div>
+<p class="found" role="status"></p>
+<p class="none" hidden>找不到相關問題。換個說法試試，或直接來信問我們。 <a href="mailto:bearhung1992@outlook.com">寄信詢問</a></p>
+</div>
 <div class="part">
-<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>常見問題</b></h2>
+<h2>圖解操作步驟</h2>
 <div class="text">
-<h3>需要註冊帳號嗎？</h3>
-<p>不需要。資料存在您自己的 iCloud；沒登入 iCloud 也能用，資料只留在這台裝置。</p>
-<h3>一定要安裝 GoodHEP 嗎？</h3>
-<p>不用。GoodOps 可以單獨使用。</p>
-<h3>買耗材要記兩次嗎？</h3>
-<p>不用。登記購入時開啟「同步記為支出帳目」，或記支出時開啟「同時入庫」，支出和庫存就會一起更新。</p>
-<h3>沒有收到提醒？</h3>
-<p>請確認裝置的「設定」已允許 GoodOps 通知，並在 GoodOps 設定開啟「這台裝置發送提醒通知」。</p>
-<h3>記錯帳怎麼辦？</h3>
-<p>打開那筆帳目修改或作廢。作廢的帳目不會計入餘額。</p>
-<h3>如何刪除資料？</h3>
-<p>請見<a href="privacy.html#zh">隱私權政策</a>的「保存與刪除」。</p>
+<details data-k="選單 找不到功能 類別 切換 商品 在哪裡">
+<summary>怎麼切換帳務、器材和耗材？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><p>點左上角的選單，再選類別。</p><picture><source srcset="help/switch-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/switch-phone-zh.jpg" alt="iPhone 截圖：切換類別的畫面" width="1206" height="900" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><p>直接點左側上方的類別。</p><picture><source srcset="help/switch-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/switch-pad-zh.jpg" alt="iPad 截圖：切換類別的畫面" width="1010" height="560" loading="lazy"></picture></div></div><p>找不到功能時，可以用選單（iPad 是左側）最上方的「搜尋」。</p></div>
+</details>
+<details data-k="新增帳目 收入 支出 金額 記帳">
+<summary>怎麼記一筆帳？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>在「帳務」按下方中間的「記一筆」，選收入或支出。</li><li>填金額，再按「儲存這筆帳目」。</li></ol><picture><source srcset="help/entry-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/entry-phone-zh.jpg" alt="iPhone 截圖：記一筆的畫面" width="1206" height="708" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>在「帳務」按左側的「記一筆」，選收入或支出。</li><li>填金額，再按「儲存這筆帳目」。</li></ol><picture><source srcset="help/entry-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/entry-pad-zh.jpg" alt="iPad 截圖：記一筆的畫面" width="1104" height="692" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="買耗材 入庫 記帳 單據 庫存 進貨">
+<summary>進貨時，怎麼一起記支出？</summary>
+<div class="answer"><ol><li>在「耗材」按「進貨」，選好耗材，填進貨數量。</li><li>打開「記帳（選填）」，填單據總金額，再按「完成進貨並記帳」。</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/receive-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/receive-phone-zh.jpg" alt="iPhone 截圖：進貨並記帳的畫面" width="1206" height="864" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/receive-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/receive-pad-zh.jpg" alt="iPad 截圖：進貨並記帳的畫面" width="1492" height="588" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="月底 核對 差額 平帳 勾選 實際餘額 存摺">
+<summary>怎麼對帳？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>在「帳務」按下方的「對帳」，選要核對的帳戶。</li><li>填存摺或現金盤點的實際餘額。</li><li>逐筆核對，對過的打勾。沒有差額後，按最下面的「完成平帳並儲存」。</li></ol><picture><img src="help/reconcile-phone-zh.jpg" alt="iPhone 截圖：對帳的畫面" width="1206" height="1517" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>在「帳務」按左側的「對帳」，選要核對的帳戶。</li><li>填存摺或現金盤點的實際餘額。</li><li>在右邊逐筆核對，對過的打勾。</li><li>沒有差額時，這裡會是「完成平帳並儲存」。圖中還有差額，請先找原因，真的找不到才產生校正帳目。</li></ol><picture><img src="help/reconcile-pad-zh.jpg" alt="iPad 截圖：對帳的畫面" width="1100" height="1124" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="換耗材 維修 完成 倒數 器材 紀錄">
+<summary>怎麼記錄更換耗材和保養？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>在「器材」點開那一台。保養做完，按「完成」。</li><li>換了耗材，按「更換」。</li><li>臨時的保養或維修，按「記一次保養／維修」。</li></ol><picture><img src="help/equipment-phone-zh.jpg" alt="iPhone 截圖：器材頁的畫面" width="1206" height="648" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>在「器材」點左邊的那一台。換了耗材，按「更換耗材」。</li><li>保養做完，按「完成」。</li><li>臨時的保養或維修，按「保養／維修」。</li></ol><picture><img src="help/equipment-pad-zh.jpg" alt="iPad 截圖：器材頁的畫面" width="1100" height="932" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="提醒 小鈴鐺 保固 更換 保養 到期">
+<summary>哪裡看快到期的項目？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><p>按右上角的小鈴鐺，看「近期到期」。</p><picture><source srcset="help/due-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/due-phone-zh.jpg" alt="iPhone 截圖：近期到期的畫面" width="1206" height="600" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><p>按左下角的小鈴鐺，看「近期到期」。</p><picture><source srcset="help/due-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/due-pad-zh.jpg" alt="iPad 截圖：近期到期的畫面" width="1356" height="408" loading="lazy"></picture></div></div><p>要先設好更換週期、保養時程或保固日期，才會列出來。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>記帳與餘額</h2>
+<div class="text">
+<details data-k="餘額不對 少錢 多錢 不準 期初">
+<summary>帳戶餘額和實際的錢對不起來？</summary>
+<div class="answer"><p>最常見的原因有這幾個：</p><ul><li>帳目日期早於帳戶的「餘額起算日」，不會計入餘額。</li><li>帳目日期在今天之後，到當天才會計入。</li><li>帳目選錯帳戶，例如現金記成銀行。</li><li>帳目的幣別和帳戶不同。</li></ul><p>檢查後還有差額，再到「對帳」逐筆核對。</p></div>
+</details>
+<details data-k="轉帳 存款 提款 領錢 互轉">
+<summary>把現金存進銀行，要記收入還是支出？</summary>
+<div class="answer"><p>都不是，請選「帳戶互轉」。如果記成一筆支出加一筆收入，報表的收入和支出都會多算。</p></div>
+</details>
+<details data-k="刪除 修改 更正 作廢">
+<summary>記錯帳了，要怎麼改？</summary>
+<div class="answer"><p>打開那筆帳目直接修改，或按「作廢這筆帳目」。作廢的帳目會留下紀錄，但不計入餘額和報表。</p></div>
+</details>
+<details data-k="鎖住 灰色 不能編輯 耗材支出">
+<summary>為什麼有些帳目不能改金額？</summary>
+<div class="answer"><p>從進貨、保養等紀錄產生的帳目，金額、日期、帳戶和分類都不能直接改，以免和庫存對不上。請作廢後重新登記，對應的庫存紀錄會一起作廢。從 GoodHEP 帶入的收費，請到 GoodHEP 修改。</p></div>
+</details>
+<details data-k="退款 退錢 上個月">
+<summary>退費給個案，要作廢原本的收入嗎？</summary>
+<div class="answer"><p>如果是以前月份的收入，建議不要作廢，否則過去的月報和餘額都會改變。請保留原帳，在本月另記一筆「跨月退費」支出。</p></div>
+</details>
+<details data-k="報表 月報 差異 未收款">
+<summary>「實收現金流」和「治療業績」的數字為什麼不同？</summary>
+<div class="answer"><p>兩個算法不一樣。實收現金流看<b>錢實際收付的日期</b>，治療業績看<b>治療的日期</b>，也包含還沒收到的錢。例如 3 月治療、4 月才付款，業績算 3 月，實收算 4 月。</p></div>
+</details>
+<details data-k="平帳 差額 餘額校正 勾選">
+<summary>對帳有差額，可以直接按校正嗎？</summary>
+<div class="answer"><p>先不要。差額常常是還沒勾選的明細，直接校正可能會重複入帳。請先核對未勾選的項目，確定找不到原因，再產生餘額校正帳目。</p></div>
+</details>
+<details data-k="固定收支 定期 每月 水電 沒入帳">
+<summary>設定了房租，為什麼沒有自動入帳？</summary>
+<div class="answer"><p>打開「到期自動入帳」後，要在到期後<b>打開 App</b> 才會入帳。沒有開啟的話，會先列在待確認項目，要按「確認入帳」才會記進帳本。</p></div>
+</details>
+<details data-k="改幣別 台幣 美元 貨幣">
+<summary>本位幣選錯了，為什麼不能改？</summary>
+<div class="answer"><p>有帳務資料後就不能再改。還沒有任何帳務時，可以到「設定 → 本位幣」更改。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>耗材、器材與商品</h2>
+<div class="text">
+<details data-k="分類 差別 選哪個 類別">
+<summary>要建成耗材、器材還是商品？</summary>
+<div class="answer"><ul><li><b>耗材</b>：會用完、要再買，例如貼片、凝膠。</li><li><b>器材</b>：會一直用、要保養，例如電療機、治療床。</li><li><b>商品</b>：要賣給客人的，例如彈力帶。商品庫存是 Pro 功能。</li></ul></div>
+</details>
+<details data-k="沒記帳 支出 進貨 入庫">
+<summary>進貨了，為什麼帳本沒有支出？</summary>
+<div class="answer"><p>耗材和商品進貨時，「記帳（選填）」預設是關的，只會增加數量。要同時記支出，請在按完成前打開它，並填寫單據總金額。</p></div>
+</details>
+<details data-k="重複 兩筆 同步">
+<summary>買耗材要記兩次嗎？</summary>
+<div class="answer"><p>不用，選一種方式就好：</p><ul><li>在「進貨」登記，並打開「記帳（選填）」。</li><li>在「記一筆」記支出，並打開「同時進貨」。</li></ul><p>兩邊都記，支出和庫存就會重複。</p></div>
+</details>
+<details data-k="沒扣 數量 更換 庫存不變">
+<summary>更換耗材後，為什麼庫存沒有減少？</summary>
+<div class="answer"><p>可能是當時選了不扣庫存，或填了 0。如果用的是之前拆開的，本來就不用扣。數量不對時，到「盤點」填入實際數量就能修正。</p></div>
+</details>
+<details data-k="對不上 負數 清點 數量錯">
+<summary>庫存數量不對，要怎麼修正？</summary>
+<div class="answer"><p>到「盤點」，只改數量不對的品項再儲存，沒改的就是相符。盤點不會影響帳本的收支。</p></div>
+</details>
+<details data-k="多台 共用 倒數 1號床">
+<summary>同一種耗材用在好幾台器材，要建很多筆嗎？</summary>
+<div class="answer"><p>不用。建一種耗材，再選「用在哪些器材」，庫存只算一份。需要各自提醒時，選「每台各自倒數」，換哪一台就只重設那一台。</p></div>
+</details>
+<details data-k="誤按 取消 還原 作廢">
+<summary>不小心按到更換，可以復原嗎？</summary>
+<div class="answer"><p>可以。馬上按提示上的「復原」，庫存和倒數都會回到更換前。提示消失後，到「紀錄」找到那一筆作廢。</p></div>
+</details>
+<details data-k="刪除 刪掉 移除 隱藏 封存 刪除耗材 刪除器材">
+<summary>找不到刪除品項的按鈕？</summary>
+<div class="answer"><p>品項不能刪除，只能封存，這樣過去的紀錄才會保留。打開品項按「編輯」，再打開「封存此項目」。封存後不再提醒，也不占免費版的名額。要找回來，在清單的篩選選「顯示已封存」。</p></div>
+</details>
+<details data-k="掃描 條碼 相機 STK-005">
+<summary>掃了 QR code 貼紙沒有反應？</summary>
+<div class="answer"><p>請用 iPhone 內建的「相機」掃，再點跳出來的連結。如果顯示找不到，可能是器材或耗材已經封存，或還沒同步到這台裝置。請到器材頁確認，需要時重新列印貼紙。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>和 GoodHEP 連結</h2>
+<div class="text">
+<details data-k="單獨 獨立 需要">
+<summary>一定要安裝 GoodHEP 嗎？</summary>
+<div class="answer"><p>不用。GoodOps 可以單獨使用。</p></div>
+</details>
+<details data-k="沒有收入 連結 治療收入 同步 看不到">
+<summary>GoodHEP 的收費為什麼沒有帶進來？</summary>
+<div class="answer"><p>請依序確認：</p><ol><li>兩個 App 使用同一個 Apple 帳號，並已登入 iCloud。</li><li>GoodOps「設定」已按「同意並連結 GoodHEP」。</li><li>GoodHEP 已訂閱 Pro，並在設定開啟「治療收費紀錄」。</li><li>結束治療時有記錄收費。</li></ol></div>
+</details>
+<details data-k="算兩次 重複 雙倍 收入太多">
+<summary>治療收入為什麼算了兩次？</summary>
+<div class="answer"><p>通常是 GoodHEP 已經帶入收費，又在 GoodOps 手動記了一筆。請把手動記的那筆作廢，之後的治療收費只在 GoodHEP 記。</p></div>
+</details>
+<details data-k="金額錯 收款 未收款">
+<summary>從 GoodHEP 帶入的收費，要在哪裡改？</summary>
+<div class="answer"><p>打開那筆收費，按「到 GoodHEP 修改收費」。金額和收款狀態只能在 GoodHEP 改，改完會自動更新到 GoodOps。</p></div>
+</details>
+<details data-k="取消連結 斷開 餘額變少">
+<summary>停止連結 GoodHEP 會怎麼樣？</summary>
+<div class="answer"><p>這台裝置會移除從 GoodHEP 帶入的收費，所以帳本、報表和餘額的數字會改變。GoodHEP 的資料和您自己記的帳都不受影響，重新連結後會再帶入。其他裝置要分別停止。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>提醒與隱私</h2>
+<div class="text">
+<details data-k="沒收到通知 沒響 保養 更換 到期">
+<summary>為什麼沒有收到提醒？</summary>
+<div class="answer"><p>請確認裝置「設定 → 通知」已允許 GoodOps，並在 GoodOps「設定」開啟「這台裝置發送提醒通知」。每台裝置要分別開啟。品項也要設好更換週期、保養時程或保固日期，才會提醒。</p></div>
+</details>
+<details data-k="隱藏 看不到金額 點點 Face ID 小工具">
+<summary>金額變成 ••••，或通知沒有寫品項名稱？</summary>
+<div class="answer"><p>這是隱私保護。總覽的金額可以按眼睛圖示顯示，或到「設定」關閉「總覽隱藏金額」。開啟 App 鎖後，通知不會顯示品項名稱，小工具也一律隱藏金額。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>同步、換手機與刪除</h2>
+<div class="text">
+<details data-k="登入 密碼 註冊">
+<summary>需要註冊帳號嗎？</summary>
+<div class="answer"><p>不需要。資料存在您自己的 iCloud。沒登入 iCloud 也能用，資料只留在這台裝置。</p></div>
+</details>
+<details data-k="換手機 換機 還原 備份 遺失 重灌">
+<summary>換新手機，資料會不見嗎？</summary>
+<div class="answer"><p>新手機登入<b>同一個 Apple 帳號</b>，安裝 GoodOps 後就會從 iCloud 取回。換機前，請在舊手機的「設定 → 同步狀態」確認已同步。如果當初選「先只在這台裝置使用」，資料不在 iCloud，請先在舊手機開啟 iCloud 同步。</p></div>
+</details>
+<details data-k="離線 上傳 iPad 另一台">
+<summary>資料一直沒有同步？</summary>
+<div class="answer"><p>到「設定」查看同步狀態，再按「立即同步 iCloud」。沒有網路、沒登入 iCloud，或 iCloud 空間不足，都會暫停同步。這段期間記的資料會留在裝置上，恢復後自動上傳。</p></div>
+</details>
+<details data-k="衝突 覆蓋 不見 LDG-002 STK-002">
+<summary>兩台裝置改了同一筆，會保留哪一個？</summary>
+<div class="answer"><p>會保留較新的那一筆；其中一邊已作廢時，保留作廢的。另一個版本可以到「設定 → 重複修改紀錄」查看。</p></div>
+</details>
+<details data-k="清空 移除 iCloud 儲存空間">
+<summary>刪掉 App，資料就全部刪除了嗎？</summary>
+<div class="answer"><p>刪除 App 會刪除這台裝置上的資料，iCloud 上的還在。只在這台裝置使用、沒有同步的話，刪除後<b>無法找回</b>。要刪除 iCloud 上的資料，請見<a href="privacy.html#zh">隱私權政策</a>的「保存與刪除」。<b>GoodOps 和 GoodHEP 共用同一個 iCloud 儲存項目</b>，從 iCloud 刪除可能會連 GoodHEP 的資料一起刪掉。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>匯出與 GoodOps Pro</h2>
+<div class="text">
+<details data-k="CSV ZIP Excel 會計 報稅 報表">
+<summary>匯出的檔案要怎麼打開？</summary>
+<div class="answer"><p>CSV 報表會包成一個壓縮檔。先在電腦或「檔案」App 解壓縮，再用試算表軟體打開裡面的檔案。分享給別人前，可以開啟「匯出時隱藏個案代稱與編號」，並確認備註裡沒有個案資料。</p></div>
+</details>
+<details data-k="價格 費用 限制 付費 升級 上限">
+<summary>免費版和 Pro 差在哪裡？</summary>
+<div class="answer"><p>記帳、對帳、月報和 CSV 匯出不用訂閱。免費版的耗材和器材合計 5 項，固定收支 3 筆。Pro 不限數量，還能使用商品庫存與賣出、QR code 貼紙、年報、保養紀錄 PDF 和主畫面小工具。</p></div>
+</details>
+<details data-k="沒開通 還原 恢復購買 OPS-009">
+<summary>已經付款了，為什麼還是免費版？</summary>
+<div class="answer"><p>先確認 App Store 登入的是當初購買的 Apple 帳號，再到訂閱頁按「回復購買」。如果顯示「購買待核准」，核准後會自動開通。GoodOps Pro 和 GoodHEP Pro 是兩個分開的訂閱。</p></div>
+</details>
+<details data-k="退訂 停止續訂 扣款 試用">
+<summary>怎麼取消訂閱或退款？</summary>
+<div class="answer"><p>到裝置「設定 → 您的名字 → 訂閱項目」取消，請在目前期間結束前至少 24 小時完成。<b>刪除 App 不會取消訂閱。</b>退款由 Apple 處理，請到 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申請。取消後，已登記的資料照常能看、能改、能匯出。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>錯誤代碼</h2>
+<div class="text">
+<details data-k="錯誤 代號 失敗 SYN DB LDG STK OPS AUTH CK">
+<summary>畫面出現錯誤代碼，該怎麼辦？</summary>
+<div class="answer"><p>先對照下面常見的代碼：</p><dl><dt>AUTH-001</dt><dd>裝置換了 iCloud 帳號。請登入原本的帳號，再重新同步。</dd><dt>AUTH-002</dt><dd>還沒登入 iCloud。到裝置「設定」登入，或先離線使用。</dd><dt>SYN-002</dt><dd>iCloud 空間滿了。資料還在裝置上，清出空間後會自動上傳。</dd><dt>SYN-003</dt><dd>沒有網路，或 iCloud 忙碌。連上網路後會自動上傳。</dd><dt>SYN-005</dt><dd>iCloud 上的帳本被刪除了，這台裝置的帳本還在。<b>先不要刪除 App</b>，到「設定」確認後重新上傳。</dd><dt>SYN-007</dt><dd>讀不到 GoodHEP 的收費。確認網路，以及兩個 App 使用同一個 Apple 帳號。</dd><dt>DB-001</dt><dd>裝置還鎖著。解鎖後再試。</dd><dt>DB-003、OPS-001</dt><dd>裝置儲存空間不足。清出空間後再試。</dd></dl><p>其他代碼，或照做後仍然出現，請把完整代碼寄給我們。</p></div>
+</details>
+</div>
 </div>
 </div>
 <div class="part">
@@ -65,21 +260,216 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </div>
 </header>
 <main class="wrap">
+<div class="faq" data-count="{n} found">
+<div class="find" role="search" hidden>
+<label for="q-en">Search common questions</label>
+<div class="field"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg><input id="q-en" type="search" placeholder="Search, e.g. new phone, reminders" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>Clear</button></div>
+<p class="found" role="status"></p>
+<p class="none" hidden>No matching questions. Try other words, or email us. <a href="mailto:bearhung1992@outlook.com">Email us</a></p>
+</div>
 <div class="part">
-<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>FAQ</b></h2>
+<h2>Step-by-step guides</h2>
 <div class="text">
-<h3>Do I need an account?</h3>
-<p>No. Your data is kept in your own iCloud, or only on this device if you’re not signed in to iCloud.</p>
-<h3>Do I need GoodHEP?</h3>
-<p>No. GoodOps works on its own.</p>
-<h3>Do I have to record a supply purchase twice?</h3>
-<p>No. Turn on “Record Linked Expense” when you record a purchase, or “Add to Stock” when you record an expense. Both the expense and the stock are updated.</p>
-<h3>Why am I not getting reminders?</h3>
-<p>Allow notifications for GoodOps in your device’s Settings, and turn on “Enable Notifications on This Device” in GoodOps settings.</p>
-<h3>What if I make a mistake?</h3>
-<p>Open the entry to edit or void it. Voided entries are not counted in balances.</p>
-<h3>How do I delete my data?</h3>
-<p>See “Retention and deletion” in the <a href="privacy.html#en">Privacy Policy</a>.</p>
+<details data-k="menu find category products where">
+<summary>How do I switch between Finances, Equipment, and Supplies?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><p>Tap the menu at the top left, then choose a category.</p><picture><source srcset="help/switch-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/switch-phone-en.jpg" alt="iPhone screenshot: Switching categories" width="1206" height="900" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><p>Tap a category at the top of the left sidebar.</p><picture><source srcset="help/switch-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/switch-pad-en.jpg" alt="iPad screenshot: Switching categories" width="1010" height="560" loading="lazy"></picture></div></div><p>Can’t find a feature? Use Search at the top of the menu, or of the sidebar on iPad.</p></div>
+</details>
+<details data-k="record income expense amount ledger">
+<summary>How do I add an entry?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Under Finances, tap Add in the center at the bottom, then choose income or expense.</li><li>Enter the amount and tap “Save Entry”.</li></ol><picture><source srcset="help/entry-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/entry-phone-en.jpg" alt="iPhone screenshot: Adding an entry" width="1206" height="708" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Under Finances, tap Add on the left, then choose income or expense.</li><li>Enter the amount and tap “Save Entry”.</li></ol><picture><source srcset="help/entry-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/entry-pad-en.jpg" alt="iPad screenshot: Adding an entry" width="1104" height="692" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="purchase buy supplies expense receipt receive">
+<summary>How do I record the cost when I receive stock?</summary>
+<div class="answer"><ol><li>Under Supplies, tap Receive, choose the supplies, and enter the quantity.</li><li>Turn on “Record Expense (Optional)”, enter the receipt total, and tap “Save Receipt & Expense”.</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/receive-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/receive-phone-en.jpg" alt="iPhone screenshot: Receiving stock and recording the expense" width="1206" height="864" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/receive-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/receive-pad-en.jpg" alt="iPad screenshot: Receiving stock and recording the expense" width="1492" height="588" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="month end balance difference check statement">
+<summary>How do I reconcile an account?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Under Finances, tap Reconcile at the bottom and choose an account.</li><li>Enter the actual balance from your statement or cash count.</li><li>Check off each transaction that matches. When there is no difference left, tap “Complete Reconciliation” at the bottom.</li></ol><picture><img src="help/reconcile-phone-en.jpg" alt="iPhone screenshot: Reconciling an account" width="1206" height="1517" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Under Finances, tap Reconcile on the left and choose an account.</li><li>Enter the actual balance from your statement or cash count.</li><li>Check off each matching transaction on the right.</li><li>With no difference left, this button says “Complete Reconciliation”. The picture still shows a difference: look for the reason first, and create an adjustment only if you can’t find it.</li></ol><picture><img src="help/reconcile-pad-en.jpg" alt="iPad screenshot: Reconciling an account" width="1100" height="1125" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="replace repair service done equipment">
+<summary>How do I record changed supplies or maintenance?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Under Equipment, open the item. When maintenance is finished, tap “Done”.</li><li>After changing a supply, tap “Change”.</li><li>For anything unscheduled, tap “Log Maintenance / Repair”.</li></ol><picture><img src="help/equipment-phone-en.jpg" alt="iPhone screenshot: An equipment page" width="1206" height="648" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Under Equipment, choose the item on the left. After changing a supply, tap “Change Supplies”.</li><li>When maintenance is finished, tap “Done”.</li><li>For anything unscheduled, tap “Maintenance / Repair”.</li></ol><picture><img src="help/equipment-pad-en.jpg" alt="iPad screenshot: An equipment page" width="1100" height="932" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="reminders bell warranty change maintenance upcoming">
+<summary>Where do I see what is due soon?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><p>Tap the bell at the top right and look under Coming Up.</p><picture><source srcset="help/due-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/due-phone-en.jpg" alt="iPhone screenshot: Items due soon" width="1206" height="600" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><p>Tap the bell at the bottom left and look under Coming Up.</p><picture><source srcset="help/due-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/due-pad-en.jpg" alt="iPad screenshot: Items due soon" width="1356" height="408" loading="lazy"></picture></div></div><p>Items appear once you set a change interval, maintenance schedule, or warranty date.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Bookkeeping and balances</h2>
+<div class="text">
+<details data-k="wrong balance off missing opening">
+<summary>My account balance doesn't match the money I have.</summary>
+<div class="answer"><p>These are the most common reasons:</p><ul><li>The entry is dated before the account's Opening Balance Date, so it isn't counted.</li><li>The entry is dated in the future. It counts once that day arrives.</li><li>The entry is in the wrong account, such as cash recorded as bank.</li><li>The entry and the account use different currencies.</li></ul><p>If there is still a difference, go through the items under Reconcile.</p></div>
+</details>
+<details data-k="move money withdraw deposit">
+<summary>I deposited cash in the bank. Is that income or an expense?</summary>
+<div class="answer"><p>Neither. Choose Transfer. Recording an expense plus an income makes both totals in your reports too high.</p></div>
+</details>
+<details data-k="delete mistake correct">
+<summary>I recorded something wrong. How do I fix it?</summary>
+<div class="answer"><p>Open the entry and edit it, or tap “Void This Entry”. Voided entries stay on record but aren't counted in balances or reports.</p></div>
+</details>
+<details data-k="locked gray edit supplies expense">
+<summary>Why can't I change the amount on some entries?</summary>
+<div class="answer"><p>Entries created by receiving stock, maintenance, and similar records can't be edited directly, so your books and stock stay in step. Void the entry and record it again. The linked stock record is voided too. Edit charges imported from GoodHEP in GoodHEP.</p></div>
+</details>
+<details data-k="money back last month">
+<summary>I refunded a patient. Should I void the original income?</summary>
+<div class="answer"><p>If the income is from an earlier month, it's better not to. Voiding it would change past reports and balances. Keep it, and record a “Refund” expense this month.</p></div>
+</details>
+<details data-k="reports monthly unpaid">
+<summary>Why are “Cash Flow” and “Treatment Revenue” different?</summary>
+<div class="answer"><p>They count different things. Cash Flow uses <b>the date money was paid</b>. Treatment Revenue uses <b>the date of the visit</b> and includes unpaid charges. A March visit paid in April is March revenue and April cash flow.</p></div>
+</details>
+<details data-k="adjustment unbalanced">
+<summary>There is a difference when I reconcile. Can I just adjust it?</summary>
+<div class="answer"><p>Not yet. The difference often comes from unchecked items, and adjusting could count them twice. Review the unchecked items first, and create a balance adjustment only if you can't find the reason.</p></div>
+</details>
+<details data-k="recurring monthly utilities automatic">
+<summary>I set up rent. Why wasn't it recorded?</summary>
+<div class="answer"><p>With “Auto-Post When Due” on, the entry is posted when you <b>open the app</b> after the due date. With it off, the entry waits under Pending Confirmation until you tap “Confirm & Post”.</p></div>
+</details>
+<details data-k="dollar money">
+<summary>I chose the wrong base currency. Why can't I change it?</summary>
+<div class="answer"><p>It can't be changed once you have financial records. Before that, you can change it in Settings > Base Currency.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Supplies, equipment, and products</h2>
+<div class="text">
+<details data-k="category type which">
+<summary>Should I add an item as a supply, equipment, or a product?</summary>
+<div class="answer"><ul><li><b>Supplies</b> get used up and bought again, such as electrode pads and gel.</li><li><b>Equipment</b> stays in use and needs upkeep, such as an electrotherapy unit or a bed.</li><li><b>Products</b> are things you sell, such as exercise bands. Product stock is a Pro feature.</li></ul></div>
+</details>
+<details data-k="purchase missing cost">
+<summary>I received stock. Why is there no expense in my ledger?</summary>
+<div class="answer"><p>For supplies and products, “Record Expense (Optional)” is off by default, so only the quantity is added. To record the cost too, turn it on before you save and enter the receipt total.</p></div>
+</details>
+<details data-k="duplicate double">
+<summary>Do I have to record a supply purchase twice?</summary>
+<div class="answer"><p>No. Pick one way:</p><ul><li>Record it under Receive and turn on “Record Expense (Optional)”.</li><li>Record it as an expense under Add and turn on “Add to Stock”.</li></ul><p>Doing both counts the expense and the stock twice.</p></div>
+</details>
+<details data-k="deduct quantity unchanged">
+<summary>I changed a supply. Why didn't the stock go down?</summary>
+<div class="answer"><p>You may have chosen not to deduct, or entered 0. That is right if you used one that was already open. If the count is off, enter the actual amount under Count.</p></div>
+</details>
+<details data-k="negative stocktake inventory">
+<summary>My stock count is wrong. How do I correct it?</summary>
+<div class="answer"><p>Go to Count, change only the items that are off, and save. Anything you leave alone counts as a match. Counting doesn't affect your ledger.</p></div>
+</details>
+<details data-k="shared countdown bed">
+<summary>I use one supply on several machines. Do I add it several times?</summary>
+<div class="answer"><p>No. Add it once and choose the machines under “Used On Which Equipment?”. Stock is counted once. To get separate reminders, choose “One Timer per Machine”. Changing one restarts only that one.</p></div>
+</details>
+<details data-k="cancel revert void">
+<summary>I tapped Change by mistake. Can I undo it?</summary>
+<div class="answer"><p>Yes. Tap “Undo” on the message right away, and the stock and countdown go back. If the message is gone, find the change under Records and void it.</p></div>
+</details>
+<details data-k="remove hide">
+<summary>Where is the button to delete an item?</summary>
+<div class="answer"><p>Items can't be deleted, only archived, so past records are kept. Open the item, tap Edit, and turn on “Archive this item”. Archived items stop sending reminders and don't count toward the free limit. To find them again, choose “Show Archived” in the list filter.</p></div>
+</details>
+<details data-k="barcode camera STK-005">
+<summary>Nothing happens when I scan a QR code sticker.</summary>
+<div class="answer"><p>Scan it with the iPhone's built-in Camera, then tap the link that appears. If the app says the item was removed, it may be archived or not synced to this device yet. Check the equipment page, and print a new sticker if needed.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Linking GoodHEP</h2>
+<div class="text">
+<details data-k="standalone required">
+<summary>Do I need GoodHEP?</summary>
+<div class="answer"><p>No. GoodOps works on its own.</p></div>
+</details>
+<details data-k="income missing sync visit">
+<summary>Why aren't my GoodHEP charges showing up?</summary>
+<div class="answer"><p>Check these in order:</p><ol><li>Both apps use the same Apple Account and are signed in to iCloud.</li><li>You tapped “Agree and Link GoodHEP” in GoodOps Settings.</li><li>GoodHEP has an active Pro subscription, and Visit Charge Records is on in its Settings.</li><li>A charge was recorded when the visit was finished.</li></ol></div>
+</details>
+<details data-k="duplicate double">
+<summary>Why is my treatment income counted twice?</summary>
+<div class="answer"><p>Usually the charge came in from GoodHEP and was also entered by hand in GoodOps. Void the one you entered by hand, and record visit charges only in GoodHEP from then on.</p></div>
+</details>
+<details data-k="amount paid unpaid">
+<summary>Where do I edit a charge that came from GoodHEP?</summary>
+<div class="answer"><p>Open the charge and tap “Edit Charge in GoodHEP”. The amount and payment status can only be changed there. GoodOps updates automatically.</p></div>
+</details>
+<details data-k="disconnect balance lower">
+<summary>What happens if I unlink GoodHEP?</summary>
+<div class="answer"><p>Charges from GoodHEP are removed from this device, so your ledger, reports, and balances will change. Your GoodHEP data and the entries you made yourself aren't affected, and the charges come back if you link again. Unlink other devices separately.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Reminders and privacy</h2>
+<div class="text">
+<details data-k="notification alert maintenance due">
+<summary>Why am I not getting reminders?</summary>
+<div class="answer"><p>Allow notifications for GoodOps in your device's Settings, and turn on “Enable Notifications on This Device” in GoodOps Settings. Do this on each device. The item also needs a change interval, a maintenance schedule, or a warranty date.</p></div>
+</details>
+<details data-k="hidden dots Face ID widget">
+<summary>Why do amounts show as ••••, or notifications leave out item names?</summary>
+<div class="answer"><p>This protects your privacy. Tap the eye icon on Overview to show amounts, or turn off “Hide Amounts on Overview” in Settings. With App Lock on, notifications leave out item names and widgets always hide amounts.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Syncing, new phones, and deleting</h2>
+<div class="text">
+<details data-k="sign up login password register">
+<summary>Do I need an account?</summary>
+<div class="answer"><p>No. Your data is kept in your own iCloud, or only on this device if you're not signed in to iCloud.</p></div>
+</details>
+<details data-k="restore backup new device lost">
+<summary>Will I lose data when I change phones?</summary>
+<div class="answer"><p>Sign in to the <b>same Apple Account</b> on the new phone and install GoodOps, and your data is restored from iCloud. Before you switch, check Settings > Sync Status on the old phone. If you chose “Use on This Device Only for Now”, your data isn't in iCloud, so turn on iCloud Sync on the old phone first.</p></div>
+</details>
+<details data-k="offline upload iPad">
+<summary>My data isn't syncing.</summary>
+<div class="answer"><p>Check the sync status in Settings, then tap “Sync with iCloud Now”. Syncing pauses when you're offline, signed out of iCloud, or out of iCloud storage. What you record meanwhile stays on the device and uploads later.</p></div>
+</details>
+<details data-k="overwrite LDG-002 STK-002">
+<summary>I edited the same entry on two devices. Which one is kept?</summary>
+<div class="answer"><p>The newer one, or the voided one if either was voided. You can see the other version in Settings > Sync Conflicts.</p></div>
+</details>
+<details data-k="erase remove icloud storage">
+<summary>Does deleting the app delete all my data?</summary>
+<div class="answer"><p>It removes the data on that device. Your iCloud data stays. If you used GoodOps on this device only, without syncing, it <b>can't be recovered</b>. To delete your iCloud data, see “Retention and deletion” in the <a href="privacy.html#en">Privacy Policy</a>. <b>GoodOps and GoodHEP share one iCloud storage item</b>, so deleting it from iCloud may also delete your GoodHEP data.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Exporting and GoodOps Pro</h2>
+<div class="text">
+<details data-k="excel accountant tax report">
+<summary>How do I open the exported files?</summary>
+<div class="answer"><p>CSV reports come in one ZIP file. Unzip it on a computer or in the Files app, then open the files inside in a spreadsheet app. Before sharing, you can turn on “Hide Patient Aliases & Numbers”. Also check that your notes contain no patient details.</p></div>
+</details>
+<details data-k="price cost limit upgrade">
+<summary>What is the difference between the free version and Pro?</summary>
+<div class="answer"><p>Bookkeeping, reconciling, monthly reports, and CSV export need no subscription. The free version covers 5 supplies and equipment items in total and 3 recurring items. Pro removes those limits and adds product stock and sales, QR code stickers, yearly reports, maintenance PDFs, and Home Screen widgets.</p></div>
+</details>
+<details data-k="not active restore OPS-009">
+<summary>I paid, but the app still shows the free version.</summary>
+<div class="answer"><p>Make sure the App Store is signed in to the Apple Account you bought it with, then tap “Restore Purchases” on the subscription screen. If the purchase is pending approval, Pro unlocks once it is approved. GoodOps Pro and GoodHEP Pro are separate subscriptions.</p></div>
+</details>
+<details data-k="unsubscribe billing trial charge">
+<summary>How do I cancel or get a refund?</summary>
+<div class="answer"><p>On your device, go to Settings > your name > Subscriptions, and cancel at least 24 hours before the current period ends. <b>Deleting the app doesn't cancel your subscription.</b> Apple handles refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. After you cancel, you can still view, edit, and export your records.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Error codes</h2>
+<div class="text">
+<details data-k="error failed SYN DB LDG STK OPS AUTH CK">
+<summary>The app shows an error code. What should I do?</summary>
+<div class="answer"><p>Check the common ones first:</p><dl><dt>AUTH-001</dt><dd>The iCloud account on this device changed. Sign in to the original account and sync again.</dd><dt>AUTH-002</dt><dd>Not signed in to iCloud. Sign in from your device's Settings, or keep working offline.</dd><dt>SYN-002</dt><dd>Your iCloud storage is full. Your data is safe on the device and uploads once you free up space.</dd><dt>SYN-003</dt><dd>Offline, or iCloud is busy. It uploads automatically once you're connected.</dd><dt>SYN-005</dt><dd>The ledger in iCloud was deleted, but the one on this device is intact. <b>Don't delete the app.</b> Confirm in Settings to upload it again.</dd><dt>SYN-007</dt><dd>GoodHEP charges couldn't be read. Check your connection and that both apps use the same Apple Account.</dd><dt>DB-001</dt><dd>The device is locked. Unlock it and try again.</dd><dt>DB-003, OPS-001</dt><dd>The device is low on storage. Free up space and try again.</dd></dl><p>For any other code, or if it keeps appearing, email us the full code.</p></div>
+</details>
+</div>
 </div>
 </div>
 <div class="part">
@@ -91,5 +481,6 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </main>
 <footer><div class="wrap"><a href="../GoodOps/index.html#en"><img src="../GoodOps/icon.png" alt="" width="44" height="44">GoodOps Support</a><a href="../GoodHEP/index.html#en"><img src="../GoodHEP/icon.png" alt="" width="44" height="44">GoodHEP Support</a></div></footer>
 </section>
+<script src="../shared/faq.js"></script>
 </body>
 </html>

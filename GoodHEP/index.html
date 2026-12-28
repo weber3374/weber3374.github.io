@@ -26,19 +26,224 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </div>
 </header>
 <main class="wrap">
+<div class="faq" data-count="找到 {n} 題">
+<div class="find" role="search" hidden>
+<label for="q-zh">搜尋常見問題</label>
+<div class="field"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg><input id="q-zh" type="search" placeholder="搜尋，例如：換手機、沒收到通知" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>清除</button></div>
+<p class="found" role="status"></p>
+<p class="none" hidden>找不到相關問題。換個說法試試，或直接來信問我們。 <a href="mailto:bearhung1992@outlook.com">寄信詢問</a></p>
+</div>
 <div class="part">
-<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>常見問題</b></h2>
+<h2>圖解操作步驟</h2>
 <div class="text">
-<h3>需要註冊帳號嗎？</h3>
-<p>不需要。GoodHEP 使用你 iPhone 上登入的 iCloud 同步資料，請確認「設定 → 你的名字 → iCloud」已登入。</p>
-<h3>個案點了邀請連結卻打不開？</h3>
-<p>請確認個案已安裝 GoodHEP 並登入 iCloud。每個邀請連結只能使用一次；如果失效，治療師可在個案頁重新產生邀請。</p>
-<h3>換新手機後資料會不見嗎？</h3>
-<p>只要登入同一個 iCloud 帳號，重新安裝 GoodHEP 後資料會自動取回。</p>
-<h3>個案沒有 iPhone 怎麼辦？</h3>
-<p>治療師可直接建檔，並匯出 A4 PDF 衛教單給個案。</p>
-<h3>怎麼刪除資料？</h3>
-<p>請見<a href="privacy.html#zh">隱私權政策</a>的「保存與刪除」。</p>
+<details data-k="新增動作 錄影 拍照 影片 照片 示範 範本 組數 次數">
+<summary>怎麼把動作加進動作庫？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>左上角選單選「處方」，按下方的「動作庫」。</li><li>按右上角的「＋」。</li><li>加入影片或照片，設好預設的運動量，再儲存。</li></ol><picture><source srcset="help/library-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/library-phone-zh.jpg" alt="iPhone 截圖：新增動作的畫面" width="1206" height="840" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>按左側的「動作庫」。</li><li>按右上角的「＋」。</li><li>加入影片或照片，設好預設的運動量，再儲存。</li></ol><picture><source srcset="help/library-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/library-pad-zh.jpg" alt="iPad 截圖：新增動作的畫面" width="1000" height="572" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="加個案 加病人 QR 碼 掃描 連結 沒有 iPhone 建檔 安卓 邀請">
+<summary>怎麼新增個案？怎麼邀請？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>左上角選單選「個案管理」，按下方的「新增個案」。</li><li>個案有 iPhone，按「產生邀請 QR 碼／連結」，讓個案掃描或傳連結給個案。</li><li>個案沒有 iPhone，按「沒有 iPhone，直接輸入個案資料」。</li></ol><picture><source srcset="help/invite-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/invite-phone-zh.jpg" alt="iPhone 截圖：新增個案的兩種方式" width="1206" height="816" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>按左側的「個案」，再按右上角的「＋」。</li><li>個案有 iPhone，選「產生邀請網址以及 QR 碼」。</li><li>個案沒有 iPhone，選「直接建立個案」。</li></ol><picture><source srcset="help/invite-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/invite-pad-zh.jpg" alt="iPad 截圖：新增個案的兩種方式" width="1000" height="444" loading="lazy"></picture></div></div><p>只用稱呼或編號，不需要真實姓名。</p></div>
+</details>
+<details data-k="新增治療 開運動 加入動作 結束治療 儲存處方">
+<summary>怎麼開處方？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>按下方中間的「新增治療」，選好個案。</li><li>按「加入動作」，可以一次勾選多個，再調整組數次數。</li><li>按「儲存處方並結束治療」。</li></ol><picture><source srcset="help/prescribe-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/prescribe-phone-zh.jpg" alt="iPhone 截圖：開處方的畫面" width="1206" height="1014" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>按左側的「新增治療」，選好個案。</li><li>在左邊清單點開部位，按動作旁的「＋」，或把動作拖到右邊，再調整組數次數。</li><li>按「儲存處方並結束治療」。</li></ol><picture><source srcset="help/prescribe-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/prescribe-pad-zh.jpg" alt="iPad 截圖：開處方的畫面" width="952" height="600" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="回報紀錄 完成 月曆 執行狀況 追蹤 打卡 查看">
+<summary>怎麼看個案有沒有做運動？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>到「個案管理」點開個案，再點「回報紀錄」。紅色手掌代表因不適提前中止。</li><li>切到「月曆」，可以看每天有沒有做。</li></ol><picture><source srcset="help/reports-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/reports-phone-zh.jpg" alt="iPhone 截圖：個案回報紀錄的畫面" width="1206" height="666" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>按左側的「個案」，點開個案，再切到「回報紀錄」。紅色手掌代表因不適提前中止。</li><li>切到「月曆」，可以看每天有沒有做。</li><li>左下角的小鈴鐺，會提醒需要關心的個案。</li></ol><picture><source srcset="help/reports-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/reports-pad-zh.jpg" alt="iPad 截圖：個案回報紀錄的畫面" width="1000" height="468" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="約時間 接受 婉拒 行事曆 排程 約診">
+<summary>怎麼安排預約？怎麼回覆預約申請？</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>左上角選單選「預約」，按下方的「安排預約」選時間。</li><li>按「預約申請」，對個案送出的申請按「接受」或「婉拒」。</li></ol><picture><source srcset="help/appointments-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/appointments-phone-zh.jpg" alt="iPhone 截圖：安排預約和預約申請的畫面" width="1206" height="666" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>按左側的「預約」。</li><li>按右上角的「＋」安排預約。</li><li>個案的申請列在右邊，點開就能回覆。直放時，請按右上角的時鐘按鈕。</li></ol><picture><source srcset="help/appointments-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/appointments-pad-zh.jpg" alt="iPad 截圖：安排預約和預約申請的畫面" width="1000" height="636" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="跟練 開始今天的運動 完成這組 暫停 喇叭 聲音 語音">
+<summary>個案怎麼跟著影片做運動？</summary>
+<div class="answer"><ol><li>在今日課表按「開始今天的運動」。做完一組，按「完成這組」。</li><li>想休息時按「暫停」。</li><li>不想聽語音，按右上角的喇叭。</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/guided-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/guided-phone-zh.jpg" alt="iPhone 截圖：跟著做運動的畫面" width="1206" height="1092" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/guided-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/guided-pad-zh.jpg" alt="iPad 截圖：跟著做運動的畫面" width="1000" height="444" loading="lazy"></picture></div></div><p>每個動作做完，要按「儲存並下一個」，最後一個按「儲存紀錄」，才會留下紀錄。</p></div>
+</details>
+<details data-k="回報 補充紀錄 組數 表情 感受 心得">
+<summary>個案怎麼填寫吃力程度和備註？</summary>
+<div class="answer"><ol><li>在今日課表點開動作，按「補充紀錄」，確認完成的組數。</li><li>選吃力程度，1 是極度輕鬆，5 是極度吃力。</li><li>按「儲存紀錄」。</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/log-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/log-phone-zh.jpg" alt="iPhone 截圖：填寫運動紀錄的畫面" width="1206" height="990" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/log-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/log-pad-zh.jpg" alt="iPad 截圖：填寫運動紀錄的畫面" width="1160" height="640" loading="lazy"></picture></div></div></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>邀請與加入</h2>
+<div class="text">
+<details data-k="失效 過期 連不上 QR 掃描 加入失敗 沒反應">
+<summary>個案點了邀請連結，卻打不開或加不進來？</summary>
+<div class="answer"><p>請依序確認：</p><ol><li>個案的手機已經安裝 GoodHEP。</li><li>手機「設定」最上方已登入 Apple 帳號，並開啟 iCloud。</li><li>這個連結沒有被別人先點過。每份邀請只能給一個人用一次。</li></ol><p>沒有自動開啟 App 時，複製整則邀請訊息，打開 GoodHEP 選個案身分，按「貼上 iCloud 邀請連結加入」。還是不行，請治療師重新產生邀請。</p></div>
+</details>
+<details data-k="重發 重新邀請 撤銷 轉傳 被領取">
+<summary>邀請連結傳錯人，或已經失效了怎麼辦？</summary>
+<div class="answer"><p>治療師打開這位個案的邀請頁面，按「重新產生邀請（移除舊邀請）」，再把新的連結或 QR 碼傳給個案。舊連結會立刻失效，原本的處方和紀錄都會保留。</p></div>
+</details>
+<details data-k="群組 共用 批次 多人 LINE">
+<summary>同一個連結可以傳給很多位個案嗎？</summary>
+<div class="answer"><p>不行。一位個案一份邀請，第一個點開的人會用掉它。請為每位個案各產生一份，不要把連結貼到群組。</p></div>
+</details>
+<details data-k="安卓 Android 紙本 列印 長輩 三星">
+<summary>個案沒有 iPhone 怎麼辦？</summary>
+<div class="answer"><p>新增個案時按「沒有 iPhone，直接輸入個案資料」，照樣可以開處方，再匯出 A4 PDF 衛教單給個案。GoodHEP 沒有 Android 版和網頁版。</p></div>
+</details>
+<details data-k="治療師 個案 切換 角色 選錯">
+<summary>一打開就選錯身分了，怎麼改？</summary>
+<div class="answer"><p>到「設定」按「重新選擇身分」。這只會回到選擇畫面，不會刪除已儲存的資料。</p></div>
+</details>
+<details data-k="空白 沒有課表 看不到處方 今日課表">
+<summary>個案打開 App，卻沒有看到運動？</summary>
+<div class="answer"><p>先確認個案是點治療師的邀請連結加入的。只下載 App、沒有點連結，就不會有課表。已經加入但還是空白，請治療師確認處方已經儲存，而且治療師的手機有連上網路。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>動作庫與處方</h2>
+<div class="text">
+<details data-k="範本 更新 同步 沒更新 組數 次數">
+<summary>我改了動作庫，為什麼個案看到的沒有變？</summary>
+<div class="answer"><p>開處方時會複製一份動作給個案，所以之後修改動作庫，不會影響已經開好的處方。要改個案看到的內容，請到那位個案的「目前處方」修改並儲存。</p></div>
+</details>
+<details data-k="新增治療 按鈕 沒有治療紀錄 看診紀錄">
+<summary>「儲存處方並結束治療」和「只儲存處方」差在哪裡？</summary>
+<div class="answer"><ul><li><b>儲存處方並結束治療</b>：存好處方，接著完成今天這次治療。可以順便寫備註、約下次時間。</li><li><b>只儲存處方</b>：只更新運動內容，不會留下今天的治療紀錄。</li><li><b>不開處方，結束治療</b>：處方不變，只完成今天這次治療。</li></ul></div>
+</details>
+<details data-k="註解 提醒 圈 朗讀 暫停">
+<summary>我設了定格和紅圈，為什麼跟練時沒有出現？</summary>
+<div class="answer"><p>這是正常的。定格只在個案按「觀看示範」時出現，會暫停、顯示紅圈和文字並朗讀。跟練時影片不會停，以免打斷動作。</p></div>
+</details>
+<details data-k="註解 消失 沒存">
+<summary>加了定格，離開後卻不見了？</summary>
+<div class="answer"><p>定格編輯完回上一頁後，還要在那一頁按儲存才會存起來。另外，更換或移除示範影片時，原本的定格會一起清除。</p></div>
+</details>
+<details data-k="影片沒聲音 沒有聲音 靜音 長度 裁切 錄影 秒數">
+<summary>示範影片為什麼沒有聲音，或被剪短了？</summary>
+<div class="answer"><p>影片只保留前 20 秒，存檔時會移除聲音。要讓個案聽到提醒，請加定格並開啟朗讀。</p></div>
+</details>
+<details data-k="隱私 筆記 看見">
+<summary>「個案備註」和「本次備註」個案看得到嗎？</summary>
+<div class="answer"><p>看不到，兩種都只有治療師看得到。個案備註跟著這位個案，本次備註跟著某一次治療。治療所介紹則是給個案看的，請不要把私人備註寫在那裡。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>預約</h2>
+<div class="text">
+<details data-k="沒有時段 不能約 約不到 班表 不可預約">
+<summary>個案說看不到可以預約的時段？</summary>
+<div class="answer"><p>請治療師檢查：</p><ul><li>開放時段讓個案自己預約是 Pro 功能，免費版的個案不會看到新時段。</li><li>「預設排班」已設好每日工時。</li><li>日期在「預約規則」的「開放天數」以內。</li><li>這位個案沒有列入預約黑名單。</li></ul></div>
+</details>
+<details data-k="審核 等待 確認 申請 接受 自動">
+<summary>個案送出預約，就算約好了嗎？</summary>
+<div class="answer"><p>還沒有。要等治療師接受才成立，個案的小鈴鐺會收到結果。熟悉的個案，治療師可以到「個案設定」開啟「此個案預約免審核」，沒有衝突的預約就會自動確認。</p></div>
+</details>
+<details data-k="遠期 天數 14天 30天 60天">
+<summary>我把時段排到下個月，為什麼個案看不到？</summary>
+<div class="answer"><p>個案只看得到「開放天數」以內的時段，預設是 14 天。治療師自己安排預約沒有這個限制，要約更遠的時間，可以由治療師直接安排。</p></div>
+</details>
+<details data-k="取消不了 改期 時限 24小時">
+<summary>個案按了取消，預約為什麼還在？</summary>
+<div class="answer"><p>超過可以自行取消的時間後，按取消只是送出請求，要等治療師確認。時限預設是預約前 24 小時，治療師可以在「預約規則」的「自行取消須提前」調整。</p></div>
+</details>
+<details data-k="上限 同一天 變灰 CAL-010 CAL-015">
+<summary>個案為什麼不能再多約一筆？</summary>
+<div class="answer"><p>個案自己預約一天只能約一個時段，同時能保留的預約也有上限。想換時間，請在「預約申請」裡對原本的預約按改期或取消，不用再約一筆。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>個案在家運動</h2>
+<div class="text">
+<details data-k="打卡 沒反應 長按 按不下去 回報">
+<summary>怎麼記錄運動完成？</summary>
+<div class="answer"><p>有兩種方式：</p><ul><li>按「開始今天的運動」跟著做。每個動作做完，要按「儲存並下一個」，最後一個按「儲存紀錄」，才會留下紀錄。</li><li>已經自己做完了，在動作卡上按住「長按完成」，直到填滿為止。只點一下不會記錄。</li></ul></div>
+</details>
+<details data-k="誤按 按錯 打卡 刪除紀錄 復原 改紀錄">
+<summary>不小心按到「長按完成」，可以取消嗎？</summary>
+<div class="answer"><p>可以，請在 6 秒內按畫面下方的「復原」。離開頁面或時間過了就會寫入，之後不能修改。如果按錯了，直接告訴治療師就好。</p></div>
+</details>
+<details data-k="次數 每天幾次 兩輪 三次 沒做完">
+<summary>跟練都做完了，為什麼今天還沒全部完成？</summary>
+<div class="answer"><p>如果治療師設定一天要做好幾輪，「開始今天的運動」每個動作一次只帶 1 輪。晚一點再按一次，就會接著做還沒完成的部分。「長按完成」則會把今天剩下的輪數一次記完。</p></div>
+</details>
+<details data-k="痛 刺痛 停止 中止 誤按">
+<summary>運動中覺得不舒服，要按哪裡？</summary>
+<div class="answer"><p>按紅色的「不適／停止」，App 會立刻暫停。請停止運動，並直接告知你的治療師。<b>這時還沒有留下紀錄，治療師也不會收到。</b>要留下紀錄，請接著做：</p><ol><li>按「填寫本次完成與中止紀錄」。</li><li>確認內容，按「儲存紀錄」。連上網路後，治療師才看得到。</li></ol><p>如果只是按錯了，按「按錯了，繼續跟練」，不會留下紀錄。</p><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/stop-phone-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/stop-phone-zh.jpg" alt="iPhone 截圖：「不適／停止」按鈕" width="1206" height="870" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/stop-pad-zh-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/stop-pad-zh.jpg" alt="iPad 截圖：「不適／停止」按鈕" width="1000" height="532" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="中斷 來電 暫停 背景 鎖定">
+<summary>接了電話或切到別的 App，跟練就停了？</summary>
+<div class="answer"><p>這是為了安全。回到 App 後按「繼續跟練」，會從剛才的地方接著做。螢幕鎖住或切到背景時不會繼續倒數。</p></div>
+</details>
+<details data-k="沒收到通知 鬧鐘 沒響 沒提醒 沒有提醒 沒提醒">
+<summary>為什麼沒有收到運動提醒？</summary>
+<div class="answer"><p>請依序確認：</p><ol><li>手機「設定 → 通知」已允許 GoodHEP。</li><li>App 的「設定」已開啟「每日居家運動提醒」，並設好時間，最多 3 個。</li><li>今天有安排運動，而且還沒做完。沒排運動的日子、今天已經做完，或處方到期後，都不會提醒。</li></ol></div>
+</details>
+<details data-k="沒上傳 同步 離線 沒收到 回報">
+<summary>個案說做了，治療師卻看不到紀錄？</summary>
+<div class="answer"><p>先確認個案做完有按儲存，沒有儲存就不會留下紀錄。另一個常見原因是個案的手機當時沒有網路。紀錄會先存在個案手機，連上網路並打開 App 後會自動補傳。也請確認雙方都已登入 iCloud。補傳完成前，個案請不要刪除 App。</p></div>
+</details>
+<details data-k="黑畫面 播放 下載 離線 轉圈">
+<summary>示範影片一直載入不出來？</summary>
+<div class="answer"><p>第一次播放需要網路下載，下載後離線也能看。請換到穩定的 Wi-Fi，再按「重新下載示範影片」。影片還沒下載時，仍可使用語音倒數。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>同步、換手機與刪除</h2>
+<div class="text">
+<details data-k="換手機 換機 還原 備份 遺失 重灌">
+<summary>治療師換新手機，資料會不見嗎？</summary>
+<div class="answer"><p>不會。新手機登入<b>同一個 Apple 帳號</b>，安裝 GoodHEP 並選治療師身分，資料就會從 iCloud 取回。換機前，請先在舊手機的「設定 → iCloud 備份狀態」確認已備份。還在下載的個案暫時不能修改，等下載完就可以。</p></div>
+</details>
+<details data-k="換手機 換機 重裝 新手機 課表不見">
+<summary>個案換新手機，要重新邀請嗎？</summary>
+<div class="answer"><p>個案登入同一個 Apple 帳號時，重新安裝 GoodHEP 就能取回課表。沒有自動出現，或換了 Apple 帳號，請治療師按「重新產生邀請（移除舊邀請）」。原本的處方和紀錄都會保留。換手機前，請先在舊手機連上網路打開 App，讓紀錄傳完。</p></div>
+</details>
+<details data-k="橘點 同步失敗 iCloud 空間不足">
+<summary>治療師的選單出現「離線模式」是什麼意思？</summary>
+<div class="answer"><p>代表這台裝置現在無法同步，可能是沒有網路、沒登入 iCloud，或 iCloud 空間不足。點「離線模式」，App 會告訴你原因和處理步驟。</p></div>
+</details>
+<details data-k="登入 密碼 註冊">
+<summary>需要註冊帳號嗎？</summary>
+<div class="answer"><p>不需要。GoodHEP 使用裝置上登入的 iCloud 同步，沒有另外的帳號和密碼。</p></div>
+</details>
+<details data-k="移除 撤銷 結案">
+<summary>怎麼刪除一位個案？會影響什麼？</summary>
+<div class="answer"><p>到個案頁的「個案設定」，按「完全刪除個案資料」。這位個案的處方、運動紀錄和預約，會從這台裝置和 iCloud 一起刪除，<b>無法復原</b>。已記錄的治療收費會保留，方便對帳。只是不想讓個案再看到內容，可以改用「撤銷個案存取」，資料會保留。</p></div>
+</details>
+<details data-k="清空 移除 iCloud 儲存空間">
+<summary>刪掉 App，資料就全部刪除了嗎？</summary>
+<div class="answer"><p>沒有。刪除 App 只會刪除這台裝置上的資料，iCloud 上的還在。要刪除 iCloud 上的資料，請見<a href="privacy.html#zh">隱私權政策</a>的「保存與刪除」。<b>GoodHEP 和 GoodOps 共用同一個 iCloud 儲存項目</b>，從 iCloud 刪除可能會連 GoodOps 的帳務一起刪掉。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>GoodHEP Pro 訂閱</h2>
+<div class="text">
+<details data-k="價格 費用 限制 付費 升級">
+<summary>免費版和 Pro 差在哪裡？</summary>
+<div class="answer"><p>免費版就能完成整個流程，最多 5 位個案，每個動作 1 個定格。Pro 的個案和定格都不限數量，還能使用動作套餐、複製處方、個案自己預約、治療所 LOGO 和治療收費紀錄。個案端永遠免費。</p></div>
+</details>
+<details data-k="上限 名額 PRO-003 免費版">
+<summary>明明沒有 5 位個案，為什麼不能再新增？</summary>
+<div class="answer"><p>還沒接受邀請的個案，和已結束的個案，都算在 5 位裡面。把不再需要的個案完全刪除，才會空出名額。刪除後無法復原，請先確認。</p></div>
+</details>
+<details data-k="沒開通 還原 恢復購買 PRO-002 換手機">
+<summary>已經付款了，為什麼還是免費版？</summary>
+<div class="answer"><p>先確認 App Store 登入的是當初購買的 Apple 帳號，再到訂閱頁按「回復購買」。如果顯示「購買待核准」，核准後會自動開通。</p></div>
+</details>
+<details data-k="退訂 停止續訂 扣款 試用">
+<summary>怎麼取消訂閱或退款？</summary>
+<div class="answer"><p>到裝置「設定 → 你的名字 → 訂閱項目」取消，請在目前期間結束前至少 24 小時完成。<b>刪除 App 不會取消訂閱。</b>退款由 Apple 處理，請到 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申請。取消後，既有個案和內容照常使用。</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>錯誤代碼</h2>
+<div class="text">
+<details data-k="錯誤 代號 失敗 INV SYN CAL DB VID CK">
+<summary>畫面出現錯誤代碼，該怎麼辦？</summary>
+<div class="answer"><p>先對照下面常見的代碼：</p><dl><dt>INV-001</dt><dd>還沒登入 iCloud。到裝置「設定」登入後再試。</dd><dt>INV-004、INV-009</dt><dd>邀請已失效，或已被別人用掉。請治療師重新產生邀請。</dd><dt>SYN-002</dt><dd>治療師的 iCloud 空間滿了。個案的紀錄還在手機裡，治療師清出空間後會自動補傳。</dd><dt>SYN-003</dt><dd>沒有網路，或 iCloud 忙碌。連上網路後會自動補傳。</dd><dt>SYN-006</dt><dd>處方剛在另一台裝置改過。重新打開處方，確認內容後再改。</dd><dt>CAL-006</dt><dd>這個時段已經不能預約，請選其他時段。</dd><dt>DB-001</dt><dd>裝置還鎖著。解鎖後再試。</dd><dt>DB-003、VID-004</dt><dd>裝置儲存空間不足。清出空間後再試。</dd></dl><p>其他代碼，或照做後仍然出現，請把完整代碼寄給我們。</p></div>
+</details>
+</div>
 </div>
 </div>
 <div class="part">
@@ -63,19 +268,224 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </div>
 </header>
 <main class="wrap">
+<div class="faq" data-count="{n} found">
+<div class="find" role="search" hidden>
+<label for="q-en">Search common questions</label>
+<div class="field"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></svg><input id="q-en" type="search" placeholder="Search, e.g. new phone, reminders" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" hidden>Clear</button></div>
+<p class="found" role="status"></p>
+<p class="none" hidden>No matching questions. Try other words, or email us. <a href="mailto:bearhung1992@outlook.com">Email us</a></p>
+</div>
 <div class="part">
-<h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 114 2c-1 .700-1.500 1.200-1.500 2.200M12 16.800h.01"/></svg></span><b>FAQ</b></h2>
+<h2>Step-by-step guides</h2>
 <div class="text">
-<h3>Do I need to sign up?</h3>
-<p>No. GoodHEP syncs with the iCloud account on your iPhone. Make sure you are signed in under Settings → your name → iCloud.</p>
-<h3>A patient's invite link doesn't open.</h3>
-<p>Make sure the patient has installed GoodHEP and is signed in to iCloud. Each invite link works only once. If it has expired, the therapist can create a new invite from the patient's page.</p>
-<h3>Will I lose data when I change phones?</h3>
-<p>No. Sign in with the same iCloud account and reinstall GoodHEP; your data is restored automatically.</p>
-<h3>What if a patient doesn't have an iPhone?</h3>
-<p>Therapists can create a record for them and export an A4 PDF handout.</p>
-<h3>How do I delete data?</h3>
-<p>See "Retention and deletion" in the <a href="privacy.html#en">Privacy Policy</a>.</p>
+<details data-k="new record video photo demo template sets reps dosage">
+<summary>How do I add an exercise to my library?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Open the menu at the top left, choose Plans, then tap Library at the bottom.</li><li>Tap + at the top right.</li><li>Add a video or photo, set the default dosage, and save.</li></ol><picture><source srcset="help/library-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/library-phone-en.jpg" alt="iPhone screenshot: Adding a new exercise" width="1206" height="840" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Tap Library on the left.</li><li>Tap + at the top right.</li><li>Add a video or photo, set the default dosage, and save.</li></ol><picture><source srcset="help/library-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/library-pad-en.jpg" alt="iPad screenshot: Adding a new exercise" width="1000" height="572" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="new patient qr code scan link no iphone android invite">
+<summary>How do I add or invite a patient?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Open the menu at the top left, choose Patients, then tap New Patient at the bottom.</li><li>If the patient has an iPhone, tap “Generate Invite QR / Link” for them to scan, or send them the link.</li><li>If not, tap “No iPhone — Enter Patient Details Directly”.</li></ol><picture><source srcset="help/invite-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/invite-phone-en.jpg" alt="iPhone screenshot: The two ways to add a patient" width="1206" height="816" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Tap Patients on the left, then + at the top right.</li><li>If the patient has an iPhone, choose “Generate Invite Link & QR Code”.</li><li>If not, choose “Create Patient Directly”.</li></ol><picture><source srcset="help/invite-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/invite-pad-en.jpg" alt="iPad screenshot: The two ways to add a patient" width="1000" height="488" loading="lazy"></picture></div></div><p>Use a nickname or number. Real names are not needed.</p></div>
+</details>
+<details data-k="prescribe prescription add visit exercise save finish">
+<summary>How do I build an exercise plan?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Tap Add Visit in the center at the bottom and choose a patient.</li><li>Tap Add Exercise to pick several at once, then adjust the sets and reps.</li><li>Tap “Save Plan and Finish Visit”.</li></ol><picture><source srcset="help/prescribe-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/prescribe-phone-en.jpg" alt="iPhone screenshot: Building an exercise plan" width="1206" height="1014" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Tap Add Visit on the left and choose a patient.</li><li>Open a body part in the list and tap + next to an exercise, or drag it to the right. Then adjust the sets and reps.</li><li>Tap “Save Plan and Finish Visit”.</li></ol><picture><source srcset="help/prescribe-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/prescribe-pad-en.jpg" alt="iPad screenshot: Building an exercise plan" width="952" height="600" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="session logs progress calendar track completed">
+<summary>How do I check whether a patient did the exercises?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Under Patients, open the patient and tap Session Logs. A red hand means the patient stopped early due to discomfort.</li><li>Switch to Calendar to see each day at a glance.</li></ol><picture><source srcset="help/reports-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/reports-phone-en.jpg" alt="iPhone screenshot: A patient’s session logs" width="1206" height="666" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Tap Patients on the left, open the patient, and choose Session Logs. A red hand means the patient stopped early due to discomfort.</li><li>Switch to Calendar to see each day at a glance.</li><li>The bell at the bottom left flags patients who need attention.</li></ol><picture><source srcset="help/reports-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/reports-pad-en.jpg" alt="iPad screenshot: A patient’s session logs" width="1000" height="468" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="appointment schedule accept decline calendar">
+<summary>How do I book a visit or answer a booking request?</summary>
+<div class="answer"><div class="shots"><div class="phone"><h3>iPhone</h3><ol><li>Open the menu at the top left, choose Scheduling, then tap Book at the bottom to pick a time.</li><li>Tap Requests, then Accept or Decline.</li></ol><picture><source srcset="help/appointments-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/appointments-phone-en.jpg" alt="iPhone screenshot: Booking a visit and answering requests" width="1206" height="666" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><ol><li>Tap Appointments on the left.</li><li>Tap + at the top right to book a visit.</li><li>Requests are listed on the right. Tap one to answer it. In portrait, tap the clock at the top right.</li></ol><picture><source srcset="help/appointments-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/appointments-pad-en.jpg" alt="iPad screenshot: Booking a visit and answering requests" width="1000" height="636" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="guided session start pause sound voice speaker finish set">
+<summary>How does a patient follow along with the exercises?</summary>
+<div class="answer"><ol><li>On the Today screen, tap “Start Today’s Exercises”. Tap “Finish Set” after each set.</li><li>Tap “Pause” to take a break.</li><li>Tap the speaker at the top right to turn the voice off.</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/guided-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/guided-phone-en.jpg" alt="iPhone screenshot: A guided exercise session" width="1206" height="1092" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/guided-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/guided-pad-en.jpg" alt="iPad screenshot: A guided exercise session" width="1000" height="486" loading="lazy"></picture></div></div><p>After each exercise, tap “Save &amp; Next”, or “Save” on the last one. Nothing is logged until you do.</p></div>
+</details>
+<details data-k="report add details sets feeling hard easy note">
+<summary>How does a patient log effort and notes?</summary>
+<div class="answer"><ol><li>On the Today screen, open the exercise and tap “Add Details”. Check the number of sets.</li><li>Choose an effort level from 1 (extremely easy) to 5 (extremely hard).</li><li>Tap “Save”.</li></ol><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/log-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/log-phone-en.jpg" alt="iPhone screenshot: Logging an exercise" width="1206" height="1626" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/log-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/log-pad-en.jpg" alt="iPad screenshot: Logging an exercise" width="1160" height="640" loading="lazy"></picture></div></div></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Invites and joining</h2>
+<div class="text">
+<details data-k="not working expired invalid QR scan failed connect">
+<summary>A patient's invite link doesn't open or won't let them join.</summary>
+<div class="answer"><p>Check these in order:</p><ol><li>GoodHEP is installed on the patient's phone.</li><li>The phone is signed in to an Apple Account in Settings, with iCloud turned on.</li><li>Nobody else has opened the link. Each invite works once, for one person.</li></ol><p>If the app doesn't open by itself, copy the whole invite message, open GoodHEP as a patient, and tap “Paste iCloud Invite Link to Join”. If it still fails, ask the therapist to reissue the invite.</p></div>
+</details>
+<details data-k="resend revoke forwarded claimed">
+<summary>I sent an invite to the wrong person, or it has expired.</summary>
+<div class="answer"><p>On the patient's invite screen, tap “Reissue Invite (Replace Previous)” and send the new link or QR code. The old link stops working right away. The plan and logs are kept.</p></div>
+</details>
+<details data-k="group share bulk">
+<summary>Can I send one link to several patients?</summary>
+<div class="answer"><p>No. Each patient needs their own invite, and the first person to open it uses it up. Create one per patient, and don't post the link in a group chat.</p></div>
+</details>
+<details data-k="android paper print">
+<summary>What if a patient doesn't have an iPhone?</summary>
+<div class="answer"><p>When adding the patient, tap “No iPhone — Enter Patient Details Directly”. You can still build a plan and export it as an A4 PDF handout. There is no Android or web version of GoodHEP.</p></div>
+</details>
+<details data-k="switch therapist patient change">
+<summary>I picked the wrong role when I first opened the app.</summary>
+<div class="answer"><p>Go to Settings and tap “Re-select Role”. This only takes you back to the role screen. Your saved data is not deleted.</p></div>
+</details>
+<details data-k="empty blank missing plan today">
+<summary>A patient opened the app but sees no exercises.</summary>
+<div class="answer"><p>Make sure the patient joined through your invite link. Installing the app alone doesn't bring in a plan. If they have joined and it is still empty, check that you saved the plan and that your phone is online.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Library and plans</h2>
+<div class="text">
+<details data-k="template update sets reps">
+<summary>I changed an exercise in my library. Why didn't the patient's plan change?</summary>
+<div class="answer"><p>A plan keeps its own copy of each exercise, so later library changes don't affect plans you already made. To change what a patient sees, edit and save that patient's current plan.</p></div>
+</details>
+<details data-k="add visit buttons record missing">
+<summary>What is the difference between “Save Plan and Finish Visit” and “Save Plan Only”?</summary>
+<div class="answer"><ul><li><b>Save Plan and Finish Visit</b> saves the plan, then completes today's visit. You can add a note and book the next one.</li><li><b>Save Plan Only</b> updates the exercises without recording a visit.</li><li><b>Finish Without Plan</b> completes today's visit and leaves the plan unchanged.</li></ul></div>
+</details>
+<details data-k="freeze frame annotation circle">
+<summary>Why don't my video cues appear during a guided session?</summary>
+<div class="answer"><p>This is expected. Cues only appear when the patient taps “Watch Demo”: the video pauses, shows the red circle and text, and reads it aloud. Guided sessions don't pause the video, so the exercise isn't interrupted.</p></div>
+</details>
+<details data-k="freeze frame lost not saved">
+<summary>I added a cue, but it disappeared.</summary>
+<div class="answer"><p>After editing cues, go back and save on that page too. Replacing or removing the demo video also clears its cues.</p></div>
+</details>
+<details data-k="audio mute length trim">
+<summary>Why is my demo video silent or cut short?</summary>
+<div class="answer"><p>Videos keep the first 20 seconds, and sound is removed when saved. To give a spoken reminder, add a cue and turn on read aloud.</p></div>
+</details>
+<details data-k="privacy private">
+<summary>Can patients see Patient Notes or Visit Notes?</summary>
+<div class="answer"><p>No. Only the therapist can see either one. Patient Notes stay with the patient, and a Visit Note belongs to one visit. The clinic description is shown to patients, so don't put private notes there.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Appointments</h2>
+<div class="text">
+<details data-k="no slots unavailable schedule">
+<summary>A patient can't see any times to book.</summary>
+<div class="answer"><p>Check these on the therapist side:</p><ul><li>Letting patients book open slots is a Pro feature. On the free plan, patients don't see new slots.</li><li>Your working hours are set under Weekly Setup.</li><li>The date is within the Booking Window in Booking Rules.</li><li>The patient is not on the booking blocklist.</li></ul></div>
+</details>
+<details data-k="pending request approval accept">
+<summary>Is an appointment confirmed as soon as the patient sends it?</summary>
+<div class="answer"><p>Not yet. The therapist must accept it first, and the patient gets the result under the bell. For patients you know well, turn on “Auto-Approve Bookings for Patient” in Patient Settings. Bookings without conflicts are then confirmed automatically.</p></div>
+</details>
+<details data-k="days ahead 14 30 60">
+<summary>I opened times for next month. Why can't patients see them?</summary>
+<div class="answer"><p>Patients only see times within the Booking Window, which is 14 days by default. The limit doesn't apply to appointments you book yourself, so you can schedule later dates for them.</p></div>
+</details>
+<details data-k="reschedule deadline 24 hours">
+<summary>A patient cancelled, but the appointment is still there.</summary>
+<div class="answer"><p>After the self-cancel cutoff, cancelling only sends a request, and the therapist must confirm it. The cutoff is 24 hours before the visit by default. You can change “Self-Cancel Cutoff Before Visit” in Booking Rules.</p></div>
+</details>
+<details data-k="limit same day CAL-010 CAL-015">
+<summary>Why can't a patient book another time?</summary>
+<div class="answer"><p>Patients can book one time per day, and there is a limit on how many upcoming appointments they can hold. To change the time, reschedule or cancel the existing appointment under Booking Requests instead of booking another.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Exercising at home</h2>
+<div class="text">
+<details data-k="check in record not working long press">
+<summary>How do I log my exercises?</summary>
+<div class="answer"><p>There are two ways:</p><ul><li>Tap “Start Today's Exercises” and follow along. After each exercise, tap “Save &amp; Next”, or “Save” on the last one. It isn't logged until you do.</li><li>If you already did them on your own, press and hold “Hold to Complete” on the exercise card until it fills. A quick tap doesn't log anything.</li></ul></div>
+</details>
+<details data-k="delete log wrong edit">
+<summary>I used “Hold to Complete” by mistake. Can I undo it?</summary>
+<div class="answer"><p>Yes. Tap “Undo” at the bottom of the screen within 6 seconds. Once the time is up or you leave the page, the log is saved and can't be changed. If that happens, just tell your therapist.</p></div>
+</details>
+<details data-k="times per day twice repeat">
+<summary>I finished the guided session. Why isn't today complete?</summary>
+<div class="answer"><p>If your therapist set several rounds a day, “Start Today's Exercises” guides you through 1 round of each exercise at a time. Tap it again later to do what is left. “Hold to Complete” logs all of today's remaining rounds at once.</p></div>
+</details>
+<details data-k="pain hurt sharp stop">
+<summary>What do I do if I feel discomfort while exercising?</summary>
+<div class="answer"><p>Tap the red “Discomfort / Stop” button. The app pauses right away. Stop exercising and tell your therapist directly. <b>Nothing has been recorded yet, and your therapist has not been notified.</b> To record it:</p><ol><li>Tap “Log Session &amp; Early Stop”.</li><li>Check the details and tap “Save”. Your therapist can see it once your phone is online.</li></ol><p>If you only tapped it by mistake, choose “Pressed by Mistake? Resume” and nothing is recorded.</p><div class="shots"><div class="phone"><h3>iPhone</h3><picture><source srcset="help/stop-phone-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/stop-phone-en.jpg" alt="iPhone screenshot: the Discomfort / Stop button" width="1206" height="870" loading="lazy"></picture></div><div class="pad"><h3>iPad</h3><picture><source srcset="help/stop-pad-en-dark.jpg" media="(prefers-color-scheme:dark)"><img src="help/stop-pad-en.jpg" alt="iPad screenshot: the Discomfort / Stop button" width="1000" height="574" loading="lazy"></picture></div></div></div>
+</details>
+<details data-k="interrupted pause phone lock">
+<summary>My session stopped when I took a call or switched apps.</summary>
+<div class="answer"><p>This is for safety. Go back to the app and tap “Resume Session” to continue where you left off. The countdown doesn't run while the screen is locked or the app is in the background.</p></div>
+</details>
+<details data-k="notification alarm silent">
+<summary>Why am I not getting exercise reminders?</summary>
+<div class="answer"><p>Check these in order:</p><ol><li>Notifications are allowed for GoodHEP in your device's Settings.</li><li>“Daily Home Exercise Reminder” is on in the app's Settings, with at least one time set. You can set up to 3.</li><li>You have exercises today that aren't done yet. There are no reminders on rest days, after you finish, or once the plan has ended.</li></ol></div>
+</details>
+<details data-k="not uploaded sync offline missing">
+<summary>The patient says they exercised, but the therapist sees no log.</summary>
+<div class="answer"><p>First check that the patient tapped Save after the exercise. Nothing is logged until they do. Another common reason is that the patient's phone was offline. The log is kept on their phone and uploads after it is back online and the app is open. Also check that both sides are signed in to iCloud. The patient shouldn't delete the app before the upload finishes.</p></div>
+</details>
+<details data-k="black screen playback download">
+<summary>The demo video won't load.</summary>
+<div class="answer"><p>The first play needs a connection. After that, the video also works offline. Switch to a stable Wi-Fi network and tap “Redownload Demonstration Video”. You can still use the voice countdown without the video.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Syncing, new phones, and deleting</h2>
+<div class="text">
+<details data-k="restore backup new device lost">
+<summary>Will a therapist lose data when changing phones?</summary>
+<div class="answer"><p>No. Sign in to the <b>same Apple Account</b> on the new phone, install GoodHEP, and choose the therapist role. Your data is restored from iCloud. Before you switch, check Settings > iCloud Backup Status on the old phone. Patients still downloading can't be edited until they finish.</p></div>
+</details>
+<details data-k="reinstall new device plan missing">
+<summary>Does a patient need a new invite after changing phones?</summary>
+<div class="answer"><p>With the same Apple Account, reinstalling GoodHEP brings the plan back. If it doesn't appear, or the Apple Account changed, ask the therapist to tap “Reissue Invite (Replace Previous)”. The plan and logs are kept. Before switching, open the app online on the old phone so all logs upload.</p></div>
+</details>
+<details data-k="orange dot sync failed storage full">
+<summary>What does “Offline Mode” in the therapist menu mean?</summary>
+<div class="answer"><p>This device can't sync right now. It may be offline, signed out of iCloud, or out of iCloud storage. Tap “Offline Mode” to see the reason and what to do.</p></div>
+</details>
+<details data-k="account login password register">
+<summary>Do I need to sign up?</summary>
+<div class="answer"><p>No. GoodHEP syncs with the iCloud account on your device. There is no separate account or password.</p></div>
+</details>
+<details data-k="remove revoke">
+<summary>How do I delete a patient, and what is removed?</summary>
+<div class="answer"><p>On the patient's page, open Patient Settings and tap “Permanently Delete Patient Data”. Their plan, logs, and appointments are removed from this device and iCloud, and this <b>can't be undone</b>. Recorded visit charges are kept for your books. To only stop a patient from seeing their plan, use “Revoke Patient Access” instead, which keeps the data.</p></div>
+</details>
+<details data-k="erase remove icloud storage">
+<summary>Does deleting the app delete all my data?</summary>
+<div class="answer"><p>No. It only removes the data on that device. Your iCloud data stays. To delete it, see “Retention and deletion” in the <a href="privacy.html#en">Privacy Policy</a>. <b>GoodHEP and GoodOps share one iCloud storage item</b>, so deleting it from iCloud may also delete your GoodOps books.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>GoodHEP Pro</h2>
+<div class="text">
+<details data-k="price cost limit upgrade">
+<summary>What is the difference between the free plan and Pro?</summary>
+<div class="answer"><p>The free plan covers the whole workflow for up to 5 patients, with 1 cue per exercise. Pro removes both limits and adds exercise packages, copying plans, patient self-booking, your clinic logo, and visit charge records. It is always free for patients.</p></div>
+</details>
+<details data-k="limit PRO-003 free plan">
+<summary>I have fewer than 5 patients. Why can't I add another?</summary>
+<div class="answer"><p>Patients who haven't accepted their invite and patients marked as ended also count. To free up a place, permanently delete a patient you no longer need. This can't be undone, so check first.</p></div>
+</details>
+<details data-k="not active restore PRO-002 new phone">
+<summary>I paid, but the app still shows the free plan.</summary>
+<div class="answer"><p>Make sure the App Store is signed in to the Apple Account you bought it with, then tap “Restore Purchases” on the subscription screen. If the purchase is pending approval, Pro unlocks once it is approved.</p></div>
+</details>
+<details data-k="unsubscribe billing trial charge">
+<summary>How do I cancel or get a refund?</summary>
+<div class="answer"><p>On your device, go to Settings > your name > Subscriptions, and cancel at least 24 hours before the current period ends. <b>Deleting the app doesn't cancel your subscription.</b> Apple handles refunds at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. After you cancel, your existing patients and content keep working.</p></div>
+</details>
+</div>
+</div>
+<div class="part">
+<h2>Error codes</h2>
+<div class="text">
+<details data-k="error failed INV SYN CAL DB VID CK">
+<summary>The app shows an error code. What should I do?</summary>
+<div class="answer"><p>Check the common ones first:</p><dl><dt>INV-001</dt><dd>Not signed in to iCloud. Sign in from your device's Settings and try again.</dd><dt>INV-004, INV-009</dt><dd>The invite has expired or was used by someone else. Ask the therapist to reissue it.</dd><dt>SYN-002</dt><dd>The therapist's iCloud storage is full. The patient's log is safe on their phone and uploads once the therapist frees up space.</dd><dt>SYN-003</dt><dd>Offline, or iCloud is busy. It uploads automatically once you're connected.</dd><dt>SYN-006</dt><dd>The plan was just changed on another device. Reopen it, check it, then edit again.</dd><dt>CAL-006</dt><dd>That time is no longer available. Choose another.</dd><dt>DB-001</dt><dd>The device is locked. Unlock it and try again.</dd><dt>DB-003, VID-004</dt><dd>The device is low on storage. Free up space and try again.</dd></dl><p>For any other code, or if it keeps appearing, email us the full code.</p></div>
+</details>
+</div>
 </div>
 </div>
 <div class="part">
@@ -87,5 +497,6 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 </main>
 <footer><div class="wrap"><a href="../GoodOps/index.html#en"><img src="../GoodOps/icon.png" alt="" width="44" height="44">GoodOps Support</a><a href="../GoodHEP/index.html#en"><img src="../GoodHEP/icon.png" alt="" width="44" height="44">GoodHEP Support</a></div></footer>
 </section>
+<script src="../shared/faq.js"></script>
 </body>
 </html>
