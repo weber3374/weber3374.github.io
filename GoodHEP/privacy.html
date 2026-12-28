@@ -20,7 +20,7 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <nav><div><a href="index.html#zh">支援</a><a href="privacy.html#zh" aria-current="page">隱私權政策</a></div><a href="#en" lang="en">English</a></nav>
 <img class="icon" src="icon.png" alt="GoodHEP" width="92" height="92">
 <h1>GoodHEP 隱私權政策</h1>
-<p class="meta">生效日期：2026 年 12 月 22 日</p>
+<p class="meta">生效日期：2026 年 12 月 28 日</p>
 
 <p>GoodHEP 是給治療師與其個案使用的居家運動 App。本政策說明 App 會處理哪些資料、存在哪裡、誰看得到，以及如何刪除。</p>
 </div>
@@ -37,8 +37,9 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></span><b>二、App 會處理哪些資料</b></h2>
 <div class="text">
 <ul>
-<li><strong>治療師端</strong>：動作庫（名稱、示範影片、縮圖、組數次數、步驟與衛教文字、定格提醒）、診所名稱與 LOGO、介紹文字、班表與預約、個案代稱與自動編號、運動內容、只有治療師看得到的個案備註與本次備註。</li>
+<li><strong>治療師端</strong>：動作庫（名稱、示範影片、縮圖、組數次數、步驟與衛教文字、定格提醒）、診所名稱與 LOGO、介紹文字、班表與預約、個案代稱與自動編號、運動內容、只有治療師看得到的個案備註與本次備註，以及選用的治療收費紀錄（收費當時的個案代稱與編號、項目、日期、金額、付款狀態與方式、加購商品、備註）。</li>
 <li><strong>個案端</strong>：運動完成紀錄（完成組數、吃力程度 1 到 5 分、是否因不適提前停止、選填備註）、預約申請、提醒時間設定。</li>
+<li>治療收費只是<strong>記錄</strong>：預設關閉，由治療師自行開啟。App 不處理付款、不連接銀行，也不會向個案收錢。</li>
 <li>App <strong>不要求、也不應輸入</strong>真實姓名、身分證字號、病歷號、生日、電話、Email 或地址。個案一律以治療師自訂的代稱顯示。</li>
 <li>App 不讀取 Apple 健康（HealthKit）資料，也不使用定位。</li>
 </ul>
@@ -51,6 +52,7 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <li><strong>你的裝置</strong>：資料存在 App 自己的儲存空間，並啟用 iOS 檔案保護。</li>
 <li><strong>你的 iCloud</strong>：資料透過 Apple 的 iCloud（CloudKit）同步到治療師自己的 iCloud 私人資料庫。每位個案的資料放在獨立的區域，治療師只會用 iCloud 一次性邀請，分享給受邀的那一位個案。代稱、備註、衛教文字等自由文字以 CloudKit 加密欄位儲存。</li>
 <li>個案回報的運動紀錄會寫進治療師分享給他的區域，因此保存在<strong>治療師的 iCloud</strong>。</li>
+<li>治療收費紀錄存在治療師的裝置與<strong>治療師自己的 iCloud 私人資料庫</strong>，不會放進分享給個案的區域。金額、項目名稱、代稱與備註以加密欄位儲存。</li>
 <li>iCloud 的儲存與安全由 Apple 依其<a href="https://www.apple.com/legal/privacy/">隱私權政策</a>處理。</li>
 </ul>
 </div>
@@ -61,7 +63,8 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <ul>
 <li>治療師看得到自己建立的所有資料，以及受邀個案回報的紀錄。</li>
 <li>個案只看得到治療師分享給他的運動內容、示範影片、自己的紀錄與預約。個案看不到其他個案的任何資料；別人已預約的時段只會顯示「不可預約」。</li>
-<li>治療師的個案備註與本次備註只存在治療師端，個案看不到。</li>
+<li>治療師的個案備註、本次備註與治療收費紀錄只存在治療師端，個案看不到。</li>
+<li>如果治療師也使用我們的記帳 App GoodOps，GoodOps 要在治療師按下同意後，才會從治療師自己的 iCloud 讀取收費紀錄。GoodHEP 只會讀取 GoodOps 的幣別、是否已有帳務，以及商品的名稱、售價與庫存數量，用來結帳加購。資料都在治療師自己的 iCloud，開發者看不到。</li>
 </ul>
 </div>
 </div>
@@ -71,7 +74,6 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <ul>
 <li><strong>相機、麥克風</strong>：治療師錄製動作示範影片。影片存檔時會移除聲音，不會保存或上傳。</li>
 <li><strong>照片</strong>：從相簿匯入示範影片或診所 LOGO。匯入的影片與圖片會移除位置等中繼資料。</li>
-<li><strong>行事曆（僅寫入）</strong>：把預約加入 iPhone 行事曆，不讀取既有行程；事件標題預設不含代稱。</li>
 <li><strong>通知</strong>：運動提醒為本機通知；iCloud 同步使用不含內容的靜默通知。鎖定畫面通知不顯示代稱。</li>
 <li>語音帶練與朗讀使用 iOS 內建語音，在裝置上處理。</li>
 </ul>
@@ -82,7 +84,8 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <div class="text">
 <ul>
 <li>資料會保存到你刪除為止。此外，為節省治療師的 iCloud 空間，預設若個案連續 90 天無活動，系統會自動清除該個案 iCloud 區域內的示範影片（處方文字、縮圖、定格與紀錄均保留）；治療師可在「iCloud 備份狀態」設定調整天數或關閉，之後該個案有新活動時會自動補傳。</li>
-<li>治療師可在個案頁「撤銷個案存取」，個案立即失去讀取權限；也可「完全刪除個案資料」，一併刪除本機與 iCloud 上該個案的資料。</li>
+<li>治療師可在個案頁「撤銷個案存取」，個案立即失去讀取權限；也可「完全刪除個案資料」，一併刪除本機與 iCloud 上該個案的資料。已記錄的治療收費會保留給治療師對帳，裡面有當時的代稱與編號。</li>
+<li>收費紀錄只能作廢，不能單筆刪除；要全部刪除，請依下方步驟刪除 iCloud 上的資料。</li>
 <li>刪除 App 會刪除裝置上的資料。要刪除 iCloud 上的資料，可到 iPhone「設定 → 你的名字 → iCloud → 管理帳號儲存空間 → GoodHEP」刪除。</li>
 <li>個案想刪除自己的紀錄，請聯絡你的治療師，因為紀錄存在治療師的 iCloud。</li>
 <li>個案可隨時停止使用並刪除 App，即撤回同意。</li>
@@ -117,7 +120,7 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <nav><div><a href="index.html#en">Support</a><a href="privacy.html#en" aria-current="page">Privacy Policy</a></div><a href="#zh" lang="zh-Hant">繁體中文</a></nav>
 <img class="icon" src="icon.png" alt="GoodHEP" width="92" height="92">
 <h1>GoodHEP Privacy Policy</h1>
-<p class="meta">Effective date: December 22, 2026</p>
+<p class="meta">Effective date: December 28, 2026</p>
 
 <p>GoodHEP is a home exercise app for therapists and their patients. This policy explains what data the app handles, where it is stored, who can see it, and how to delete it.</p>
 </div>
@@ -134,8 +137,9 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <h2><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></span><b>2. Data the app handles</b></h2>
 <div class="text">
 <ul>
-<li><strong>Therapists</strong>: exercise library (names, demo videos, thumbnails, sets and reps, steps and education text, video cues), clinic name and logo, clinic description, schedule and appointments, patient aliases and auto-generated numbers, exercise plans, and private patient and session notes visible only to the therapist.</li>
+<li><strong>Therapists</strong>: exercise library (names, demo videos, thumbnails, sets and reps, steps and education text, video cues), clinic name and logo, clinic description, schedule and appointments, patient aliases and auto-generated numbers, exercise plans, private patient and session notes visible only to the therapist, and optional visit charge records (the patient's alias and number at the time, service, date, amount, payment status and method, products added, and a note).</li>
 <li><strong>Patients</strong>: exercise logs (sets completed, effort level 1 to 5, whether they stopped early due to discomfort, optional note), appointment requests, and reminder times.</li>
+<li>Visit charges are <strong>records only</strong>. The feature is off until the therapist turns it on. The app does not process payments, connect to banks, or collect money from patients.</li>
 <li>The app <strong>does not ask for, and you should not enter</strong>, real names, national ID numbers, medical record numbers, birthdays, phone numbers, email, or addresses. Patients are shown only by an alias chosen by the therapist.</li>
 <li>The app does not read Apple Health (HealthKit) data and does not use location.</li>
 </ul>
@@ -148,6 +152,7 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <li><strong>Your device</strong>: data is kept in the app's own storage with iOS file protection.</li>
 <li><strong>Your iCloud</strong>: data syncs through Apple iCloud (CloudKit) to the therapist's own private iCloud database. Each patient's data is kept in a separate zone, shared only with the one invited patient through a one-time iCloud invitation. Free text such as aliases, notes, and education text is stored in CloudKit encrypted fields.</li>
 <li>Exercise logs from a patient are written to the zone the therapist shared with them, so they are stored in <strong>the therapist's iCloud</strong>.</li>
+<li>Visit charge records are stored on the therapist's device and in <strong>the therapist's own private iCloud database</strong>. They are never placed in a zone shared with a patient. Amounts, service names, aliases, and notes are stored in encrypted fields.</li>
 <li>iCloud storage and security are handled by Apple under its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</li>
 </ul>
 </div>
@@ -158,7 +163,8 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <ul>
 <li>Therapists see everything they create and the logs from patients they invited.</li>
 <li>Patients see only the plan, demo videos, their own logs, and appointments shared with them. Patients never see other patients' data; slots booked by others appear only as "Unavailable".</li>
-<li>Therapists' private patient notes and session notes stay on the therapist's side and are never shown to patients.</li>
+<li>Therapists' private patient notes, session notes, and visit charge records stay on the therapist's side and are never shown to patients.</li>
+<li>If the therapist also uses GoodOps, our bookkeeping app, GoodOps reads charge records from the therapist's own iCloud only after the therapist agrees. GoodHEP reads only the GoodOps currency, whether bookkeeping entries exist, and product names, prices, and stock counts, so products can be added at checkout. All of this stays in the therapist's own iCloud, and the developer cannot see it.</li>
 </ul>
 </div>
 </div>
@@ -168,7 +174,6 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <ul>
 <li><strong>Camera and microphone</strong>: for therapists to record exercise demo videos. Sound is removed when a video is saved and is never stored or uploaded.</li>
 <li><strong>Photos</strong>: to import demo videos or a clinic logo. Location and other metadata are removed from imported videos and images.</li>
-<li><strong>Calendar (write only)</strong>: to add appointments to the iPhone calendar. Existing events are never read, and event titles do not include the alias by default.</li>
 <li><strong>Notifications</strong>: exercise reminders are local notifications; iCloud sync uses silent notifications with no content. Lock screen notifications never show aliases.</li>
 <li>The voice guide and read-aloud cues use the built-in iOS voice on the device.</li>
 </ul>
@@ -179,7 +184,8 @@ if(!location.hash&&!/^zh/i.test(navigator.language||''))location.replace('#en')
 <div class="text">
 <ul>
 <li>Data is kept until you delete it. In addition, to save the therapist's iCloud storage, if a patient has no activity for 90 consecutive days by default, demo videos in that patient's iCloud zone are automatically removed (exercise text, thumbnails, video cues, and logs are kept); therapists can adjust the number of days or turn this off in iCloud Backup Status settings, and videos are re-uploaded automatically if new activity occurs.</li>
-<li>On a patient's page, therapists can revoke patient access, which immediately removes the patient's access, or delete all of the patient's data, which removes it from the device and from iCloud.</li>
+<li>On a patient's page, therapists can revoke patient access, which immediately removes the patient's access, or delete all of the patient's data, which removes it from the device and from iCloud. Recorded visit charges are kept for the therapist's bookkeeping, including the alias and number at the time.</li>
+<li>Charge records can be voided but not deleted one by one. To delete all of them, delete the data in iCloud using the steps below.</li>
 <li>Deleting the app removes data on the device. To delete data in iCloud, go to Settings → your name → iCloud → Manage Account Storage → GoodHEP.</li>
 <li>Patients who want their logs deleted should contact their therapist, because the logs are stored in the therapist's iCloud.</li>
 <li>Patients can withdraw consent at any time by stopping use and deleting the app.</li>
